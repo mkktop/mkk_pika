@@ -1,0 +1,64 @@
+name: 恢复下载指定编号区间
+on:
+  workflow_dispatch:
+    inputs:
+      seq_min:
+        description: '起始编号（含）'
+        required: true
+      seq_max:
+        description: '结束编号（含）'
+        required: true
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+      - name: 配置Python环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - name: 安装依赖库
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 执行恢复下载
+        env:
+          USER_NAME: ${{secrets.USER_NAME}}
+          USER_PASSWORD: ${{secrets.USER_PASSWORD}}
+          MAX_SIZE_GB: '0'       # 恢复不限总量，确保区间内全部下完
+          HARD_MAX_SIZE_GB: '7'
+        run: python ./src/recover.py ${{ inputs.seq_min }} ${{ inputs.seq_max }}
+      - name: 生成压缩包名称
+        id: pkg
+        run: |
+          if [ -f run_seq.txt ]; then
+            read -r IDX_MIN IDX_MAX < run_seq.txt
+            if [[ "$IDX_MIN" =~ ^[0-9]+$ ]] && [ "$IDX_MIN" -gt 0 ]; then
+              echo "name=pika$(printf '%06d' "$IDX_MIN")_$(printf '%06d' "$IDX_MAX")" >> "$GITHUB_OUTPUT"
+            else
+              echo "name=pika_none" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "name=pika_none" >> "$GITHUB_OUTPUT"
+          fi
+      - name: 上传爬虫结果
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pkg.outputs.name }}
+          path: ./comics/
+          retention-days: 90
+          if-no-files-found: warn
+      - name: 提交配置到Git
+        run: |
+          git config --global user.name "GitHub Action"
+          git config --global user.email "action@github.com"
+          git add ./data/ || echo "data目录无文件可添加"
+          git add ./logs/ || echo "logs目录无文件可添加"
+          git commit -m "Recover comics ${{ inputs.seq_min }}-${{ inputs.seq_max }} $(date +'%Y-%m-%d_%H-%M-%S')" || echo "无新数据需提交"
+          git push origin master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

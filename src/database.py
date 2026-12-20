@@ -341,6 +341,23 @@ class ComicSQLiteDB:
             for row in self.cursor.fetchall()
         ]
 
+    def get_comics_by_seq_range(self, seq_min: int, seq_max: int) -> List[Dict]:
+        """按编号区间查询漫画（恢复下载用）"""
+        self.cursor.execute('''
+            SELECT comic_id, title, seq FROM comic_info
+            WHERE seq BETWEEN ? AND ?
+            ORDER BY seq
+            ''', (seq_min, seq_max))
+        columns = [desc[0] for desc in self.cursor.description]
+        return [dict(zip(columns, row)) for row in self.cursor.fetchall()]
+
+    def clear_downloaded_episodes(self, comic_id: str):
+        """清空已下载章节记录，使下次下载时全部章节重新抓取（恢复用）"""
+        self.cursor.execute(
+            'UPDATE comic_info SET downloaded_episodes = NULL WHERE comic_id = ?',
+            (comic_id,))
+        self.conn.commit()
+
     def add_comic_failure(self, comic_id: str, error: str = '') -> int:
         """记录一次下载失败，返回累计失败次数"""
         self.cursor.execute('''
