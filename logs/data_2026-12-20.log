@@ -14960,3 +14960,1612 @@
 2026-12-20 02:07:24 - mkk_pika - main.py:395 - INFO - 本次下载编号区间：019874 - 020049（共176本）
 2026-12-20 02:07:24 - mkk_pika - main.py:401 - INFO - 本次任务下载完毕，共下载3.51 GB
 2026-12-20 02:07:24 - mkk_pika - database.py:230 - INFO - 数据库连接已关闭
+2026-12-20 05:33:38 - mkk_pika - recover.py:19 - INFO - ============================================================
+2026-12-20 05:33:38 - mkk_pika - recover.py:20 - INFO - === 恢复编号 11675 - 11813 的漫画 ===
+2026-12-20 05:33:38 - mkk_pika - database.py:94 - INFO - 表和索引初始化成功
+2026-12-20 05:33:38 - mkk_pika - recover.py:23 - INFO - 本次下载上限：软 不限制 / 硬 不限制
+2026-12-20 05:33:39 - mkk_pika - api.py:109 - INFO - 登录成功
+2026-12-20 05:33:39 - mkk_pika - recover.py:30 - INFO - 待恢复 139 本漫画
+2026-12-20 05:33:39 - mkk_pika - main.py:98 - INFO - 开始检查(C89) 騎空士達の性処理事情 (グランブルーファンタジー) 是否存在未下载章节
+2026-12-20 05:33:39 - mkk_pika - main.py:113 - INFO - 正在下载:[(C89) 騎空士達の性処理事情 (グランブルーファンタジー) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:33:39 - mkk_pika - main.py:117 - INFO - [{'_id': '5a18e3d31bcef356a74b9605', 'id': '5a18e3d31bcef356a74b9605', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T03:06:36.209Z'}]
+2026-12-20 05:33:39 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:33:41 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:33:41 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:41 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:41 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:33:42 - mkk_pika - recover.py:50 - INFO - [11675] (C89) 騎空士達の性処理事情 (グランブルーファンタジー)  恢复完成
+2026-12-20 05:33:42 - mkk_pika - main.py:98 - INFO - 开始检查第一次的Gal是否存在未下载章节
+2026-12-20 05:33:42 - mkk_pika - main.py:113 - INFO - 正在下载:[第一次的Gal]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:33:42 - mkk_pika - main.py:117 - INFO - [{'_id': '5821adf15f6b9a4f93f61b51', 'id': '5821adf15f6b9a4f93f61b51', 'order': 1, 'title': '第01话', 'updated_at': '2016-12-02T17:11:58.420Z'}, {'_id': '5821adf25f6b9a4f93f61b79', 'id': '5821adf25f6b9a4f93f61b79', 'order': 2, 'title': '第02话', 'updated_at': '2016-12-02T17:11:58.421Z'}, {'_id': '5821adf25f6b9a4f93f61b9d', 'id': '5821adf25f6b9a4f93f61b9d', 'order': 3, 'title': '第03话', 'updated_at': '2016-12-02T17:11:58.421Z'}, {'_id': '593d6b999950da79603245a6', 'id': '593d6b999950da79603245a6', 'order': 4, 'title': '第04话', 'updated_at': '2017-06-11T10:59:38.786Z'}, {'_id': '593d6b999950da79603245a7', 'id': '593d6b999950da79603245a7', 'order': 5, 'title': '第05话', 'updated_at': '2017-06-11T11:03:59.095Z'}, {'_id': '5821adf45f6b9a4f93f61c07', 'id': '5821adf45f6b9a4f93f61c07', 'order': 6, 'title': '第06话', 'updated_at': '2017-06-11T16:11:05.956Z'}, {'_id': '5821adf45f6b9a4f93f61c39', 'id': '5821adf45f6b9a4f93f61c39', 'order': 7, 'title': '第07话', 'updated_at': '2017-05-21T08:33:28.414Z'}, {'_id': '5821adf55f6b9a4f93f61c5d', 'id': '5821adf55f6b9a4f93f61c5d', 'order': 8, 'title': '第08话', 'updated_at': '2016-12-02T17:11:58.421Z'}, {'_id': '5821adf55f6b9a4f93f61c89', 'id': '5821adf55f6b9a4f93f61c89', 'order': 9, 'title': '第09话', 'updated_at': '2016-12-02T17:11:58.421Z'}, {'_id': '5821adf65f6b9a4f93f61ceb', 'id': '5821adf65f6b9a4f93f61ceb', 'order': 11, 'title': '第11话', 'updated_at': '2016-12-02T17:11:58.421Z'}, {'_id': '5821adf65f6b9a4f93f61cad', 'id': '5821adf65f6b9a4f93f61cad', 'order': 11, 'title': '第10话', 'updated_at': '2016-12-14T16:29:24.167Z'}, {'_id': '5821adf65f6b9a4f93f61d15', 'id': '5821adf65f6b9a4f93f61d15', 'order': 12, 'title': '第12话', 'updated_at': '2016-12-02T17:11:58.422Z'}, {'_id': '5841ab5ed07271cd661780cf', 'id': '5841ab5ed07271cd661780cf', 'order': 13, 'title': '第13话', 'updated_at': '2016-12-02T13:58:49.749Z'}, {'_id': '5851736451081abb3882d9b6', 'id': '5851736451081abb3882d9b6', 'order': 14, 'title': '第14话', 'updated_at': '2016-12-14T14:06:21.633Z'}, {'_id': '5851736451081abb3882d9b7', 'id': '5851736451081abb3882d9b7', 'order': 15, 'title': '第15话', 'updated_at': '2016-12-14T14:09:03.427Z'}, {'_id': '5851736451081abb3882d9b8', 'id': '5851736451081abb3882d9b8', 'order': 16, 'title': '第16话', 'updated_at': '2016-12-14T14:28:09.799Z'}, {'_id': '5851736451081abb3882d9b9', 'id': '5851736451081abb3882d9b9', 'order': 17, 'title': '第17话', 'updated_at': '2016-12-14T14:29:37.908Z'}, {'_id': '5851736451081abb3882d9ba', 'id': '5851736451081abb3882d9ba', 'order': 18, 'title': '第18话', 'updated_at': '2016-12-14T14:31:55.457Z'}, {'_id': '5853e82bc6fa04bb2191f999', 'id': '5853e82bc6fa04bb2191f999', 'order': 19, 'title': '第19话', 'updated_at': '2016-12-16T13:00:38.526Z'}, {'_id': '58a69e36003e9a0cd261025f', 'id': '58a69e36003e9a0cd261025f', 'order': 20, 'title': '第20话', 'updated_at': '2017-02-17T05:39:21.536Z'}, {'_id': '58baaa69247cda07d655c9cf', 'id': '58baaa69247cda07d655c9cf', 'order': 21, 'title': '第21话', 'updated_at': '2017-03-04T05:10:22.109Z'}, {'_id': '58c57ba33f5ca24bed33b870', 'id': '58c57ba33f5ca24bed33b870', 'order': 22, 'title': '第22话', 'updated_at': '2017-03-12T14:50:04.296Z'}, {'_id': '58c57ba33f5ca24bed33b871', 'id': '58c57ba33f5ca24bed33b871', 'order': 23, 'title': '第23话', 'updated_at': '2017-03-12T14:50:55.669Z'}, {'_id': '58d2871445359b1b9a8d320d', 'id': '58d2871445359b1b9a8d320d', 'order': 24, 'title': '第24话', 'updated_at': '2017-03-21T15:06:29.023Z'}, {'_id': '58d2871445359b1b9a8d320e', 'id': '58d2871445359b1b9a8d320e', 'order': 25, 'title': '第25话', 'updated_at': '2017-03-21T14:55:39.478Z'}, {'_id': '58db83890d66897fa58fab01', 'id': '58db83890d66897fa58fab01', 'order': 26, 'title': '第26话', 'updated_at': '2017-03-29T08:19:28.975Z'}, {'_id': '58db83890d66897fa58fab02', 'id': '58db83890d66897fa58fab02', 'order': 27, 'title': '第27话', 'updated_at': '2017-03-29T08:14:38.282Z'}, {'_id': '58f8668727374a07636fb193', 'id': '58f8668727374a07636fb193', 'order': 28, 'title': '第28话', 'updated_at': '2017-04-20T03:22:58.586Z'}, {'_id': '58fb6c647b50dd19fbe49d7c', 'id': '58fb6c647b50dd19fbe49d7c', 'order': 29, 'title': '第29话', 'updated_at': '2017-04-22T13:46:36.283Z'}, {'_id': '58fb6c647b50dd19fbe49d7d', 'id': '58fb6c647b50dd19fbe49d7d', 'order': 30, 'title': '第30话', 'updated_at': '2017-04-22T13:26:48.762Z'}, {'_id': '592150d8a263b8575ea1696f', 'id': '592150d8a263b8575ea1696f', 'order': 31, 'title': '第31话', 'updated_at': '2017-05-21T06:30:11.745Z'}, {'_id': '592c27bec30d135ad6176ed8', 'id': '592c27bec30d135ad6176ed8', 'order': 32, 'title': '第32话', 'updated_at': '2017-05-29T11:22:56.928Z'}, {'_id': '593d6b999950da79603245a8', 'id': '593d6b999950da79603245a8', 'order': 33, 'title': '第33话', 'updated_at': '2017-06-11T06:30:19.120Z'}, {'_id': '5983e3dfdb78c5321a2cbc49', 'id': '5983e3dfdb78c5321a2cbc49', 'order': 34, 'title': '第34话', 'updated_at': '2017-08-03T13:10:34.619Z'}, {'_id': '5983e3dfdb78c5321a2cbc4a', 'id': '5983e3dfdb78c5321a2cbc4a', 'order': 35, 'title': '第35话', 'updated_at': '2017-08-03T13:12:42.199Z'}, {'_id': '598b44e4ef942104d84d1321', 'id': '598b44e4ef942104d84d1321', 'order': 36, 'title': '第36话', 'updated_at': '2017-08-09T14:51:54.204Z'}, {'_id': '598b44e4ef942104d84d1322', 'id': '598b44e4ef942104d84d1322', 'order': 37, 'title': '第37话', 'updated_at': '2017-08-09T14:52:39.809Z'}, {'_id': '59b01107522af80fbe9b24ea', 'id': '59b01107522af80fbe9b24ea', 'order': 38, 'title': '第38话', 'updated_at': '2017-09-06T14:26:18.411Z'}, {'_id': '59b01107522af80fbe9b24eb', 'id': '59b01107522af80fbe9b24eb', 'order': 39, 'title': '第39话', 'updated_at': '2017-09-06T14:42:01.477Z'}, {'_id': '59bcdeabc382c173e5ef7b92', 'id': '59bcdeabc382c173e5ef7b92', 'order': 40, 'title': '第40话', 'updated_at': '2017-09-16T04:58:19.480Z'}, {'_id': '59c928d21e9253643eca7efa', 'id': '59c928d21e9253643eca7efa', 'order': 41, 'title': '第41话', 'updated_at': '2017-09-25T10:46:08.065Z'}, {'_id': '5a18e3e01c6f59567ff5f384', 'id': '5a18e3e01c6f59567ff5f384', 'order': 42, 'title': '第42话', 'updated_at': '2017-11-25T03:05:41.004Z'}, {'_id': '5a18e3e01c6f59567ff5f385', 'id': '5a18e3e01c6f59567ff5f385', 'order': 43, 'title': '第43话', 'updated_at': '2017-11-25T03:10:45.977Z'}]
+2026-12-20 05:33:42 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:1_第01话
+2026-12-20 05:33:44 - mkk_pika - main.py:194 - INFO - [episode:第01话      ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:33:44 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:44 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:44 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:33:45 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:2_第02话
+2026-12-20 05:33:46 - mkk_pika - main.py:194 - INFO - [episode:第02话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:33:46 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:46 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:46 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:33:47 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:3_第03话
+2026-12-20 05:33:48 - mkk_pika - main.py:194 - INFO - [episode:第03话      ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:33:48 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:48 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:48 - mkk_pika - database.py:313 - INFO - ['1', '2', '3']
+2026-12-20 05:33:49 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:4_第04话
+2026-12-20 05:33:50 - mkk_pika - main.py:194 - INFO - [episode:第04话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:33:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:50 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4']
+2026-12-20 05:33:52 - mkk_pika - main.py:166 - INFO - 找到 14 张图片在:5_第05话
+2026-12-20 05:33:53 - mkk_pika - main.py:194 - INFO - [episode:第05话      ] downloaded:    14, total:  14, progress:100%
+2026-12-20 05:33:53 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:53 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:53 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5']
+2026-12-20 05:33:54 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:6_第06话
+2026-12-20 05:33:55 - mkk_pika - main.py:194 - INFO - [episode:第06话      ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:33:55 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:55 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:55 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6']
+2026-12-20 05:33:56 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:7_第07话
+2026-12-20 05:33:57 - mkk_pika - main.py:194 - INFO - [episode:第07话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:33:57 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:57 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:57 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7']
+2026-12-20 05:33:58 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:8_第08话
+2026-12-20 05:33:59 - mkk_pika - main.py:194 - INFO - [episode:第08话      ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:33:59 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:33:59 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:33:59 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8']
+2026-12-20 05:34:00 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:9_第09话
+2026-12-20 05:34:01 - mkk_pika - main.py:194 - INFO - [episode:第09话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:01 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:01 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:01 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+2026-12-20 05:34:03 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:11_第11话
+2026-12-20 05:34:03 - mkk_pika - main.py:194 - INFO - [episode:第11话      ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:34:03 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:03 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:03 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11']
+2026-12-20 05:34:05 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:11_第10话
+2026-12-20 05:34:06 - mkk_pika - main.py:194 - INFO - [episode:第10话      ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:34:06 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:06 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:06 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11']
+2026-12-20 05:34:08 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:12_第12话
+2026-12-20 05:34:08 - mkk_pika - main.py:194 - INFO - [episode:第12话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:08 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:08 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:08 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12']
+2026-12-20 05:34:10 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:13_第13话
+2026-12-20 05:34:10 - mkk_pika - main.py:194 - INFO - [episode:第13话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:10 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:10 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:10 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13']
+2026-12-20 05:34:12 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:14_第14话
+2026-12-20 05:34:12 - mkk_pika - main.py:194 - INFO - [episode:第14话      ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:34:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:12 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14']
+2026-12-20 05:34:14 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:15_第15话
+2026-12-20 05:34:14 - mkk_pika - main.py:194 - INFO - [episode:第15话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:14 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:14 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:14 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15']
+2026-12-20 05:34:16 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:16_第16话
+2026-12-20 05:34:16 - mkk_pika - main.py:194 - INFO - [episode:第16话      ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:34:16 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:16 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:16 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16']
+2026-12-20 05:34:18 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:17_第17话
+2026-12-20 05:34:18 - mkk_pika - main.py:194 - INFO - [episode:第17话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:18 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17']
+2026-12-20 05:34:20 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:18_第18话
+2026-12-20 05:34:21 - mkk_pika - main.py:194 - INFO - [episode:第18话      ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:34:21 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:21 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:21 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18']
+2026-12-20 05:34:22 - mkk_pika - main.py:166 - INFO - 找到 23 张图片在:19_第19话
+2026-12-20 05:34:23 - mkk_pika - main.py:194 - INFO - [episode:第19话      ] downloaded:    23, total:  23, progress:100%
+2026-12-20 05:34:23 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:23 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:23 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19']
+2026-12-20 05:34:24 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:20_第20话
+2026-12-20 05:34:25 - mkk_pika - main.py:194 - INFO - [episode:第20话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:34:25 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:25 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:25 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20']
+2026-12-20 05:34:26 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:21_第21话
+2026-12-20 05:34:27 - mkk_pika - main.py:194 - INFO - [episode:第21话      ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:34:27 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:27 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:27 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21']
+2026-12-20 05:34:29 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:22_第22话
+2026-12-20 05:34:30 - mkk_pika - main.py:194 - INFO - [episode:第22话      ] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:34:30 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:30 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:30 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22']
+2026-12-20 05:34:31 - mkk_pika - main.py:166 - INFO - 找到 11 张图片在:23_第23话
+2026-12-20 05:34:32 - mkk_pika - main.py:194 - INFO - [episode:第23话      ] downloaded:    11, total:  11, progress:100%
+2026-12-20 05:34:32 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:32 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:32 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23']
+2026-12-20 05:34:33 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:24_第24话
+2026-12-20 05:34:35 - mkk_pika - main.py:194 - INFO - [episode:第24话      ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:34:35 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:35 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:35 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24']
+2026-12-20 05:34:36 - mkk_pika - main.py:166 - INFO - 找到 22 张图片在:25_第25话
+2026-12-20 05:34:37 - mkk_pika - main.py:194 - INFO - [episode:第25话      ] downloaded:    22, total:  22, progress:100%
+2026-12-20 05:34:37 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:37 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:37 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25']
+2026-12-20 05:34:38 - mkk_pika - main.py:166 - INFO - 找到 28 张图片在:26_第26话
+2026-12-20 05:34:39 - mkk_pika - main.py:194 - INFO - [episode:第26话      ] downloaded:    28, total:  28, progress:100%
+2026-12-20 05:34:39 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:39 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:39 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26']
+2026-12-20 05:34:41 - mkk_pika - main.py:166 - INFO - 找到 15 张图片在:27_第27话
+2026-12-20 05:34:42 - mkk_pika - main.py:194 - INFO - [episode:第27话      ] downloaded:    15, total:  15, progress:100%
+2026-12-20 05:34:42 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:42 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:42 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27']
+2026-12-20 05:34:43 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:28_第28话
+2026-12-20 05:34:44 - mkk_pika - main.py:194 - INFO - [episode:第28话      ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:34:44 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:44 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:44 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28']
+2026-12-20 05:34:45 - mkk_pika - main.py:166 - INFO - 找到 22 张图片在:29_第29话
+2026-12-20 05:34:46 - mkk_pika - main.py:194 - INFO - [episode:第29话      ] downloaded:    22, total:  22, progress:100%
+2026-12-20 05:34:46 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:46 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:46 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29']
+2026-12-20 05:34:48 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:30_第30话
+2026-12-20 05:34:49 - mkk_pika - main.py:194 - INFO - [episode:第30话      ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:34:49 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:49 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:49 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30']
+2026-12-20 05:34:50 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:31_第31话
+2026-12-20 05:34:51 - mkk_pika - main.py:194 - INFO - [episode:第31话      ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:34:51 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:51 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:51 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31']
+2026-12-20 05:34:53 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:32_第32话
+2026-12-20 05:34:54 - mkk_pika - main.py:194 - INFO - [episode:第32话      ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:34:54 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:54 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:54 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32']
+2026-12-20 05:34:55 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:33_第33话
+2026-12-20 05:34:56 - mkk_pika - main.py:194 - INFO - [episode:第33话      ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:34:56 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:56 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:56 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33']
+2026-12-20 05:34:57 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:34_第34话
+2026-12-20 05:34:59 - mkk_pika - main.py:194 - INFO - [episode:第34话      ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:34:59 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:34:59 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:34:59 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34']
+2026-12-20 05:35:00 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:35_第35话
+2026-12-20 05:35:01 - mkk_pika - main.py:194 - INFO - [episode:第35话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:35:01 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:01 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:01 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35']
+2026-12-20 05:35:02 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:36_第36话
+2026-12-20 05:35:03 - mkk_pika - main.py:194 - INFO - [episode:第36话      ] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:35:03 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:03 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:03 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36']
+2026-12-20 05:35:05 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:37_第37话
+2026-12-20 05:35:05 - mkk_pika - main.py:194 - INFO - [episode:第37话      ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:35:05 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:05 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:05 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37']
+2026-12-20 05:35:07 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:38_第38话
+2026-12-20 05:35:08 - mkk_pika - main.py:194 - INFO - [episode:第38话      ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:35:08 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:08 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:08 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38']
+2026-12-20 05:35:09 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:39_第39话
+2026-12-20 05:35:10 - mkk_pika - main.py:194 - INFO - [episode:第39话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:35:10 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:10 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:10 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39']
+2026-12-20 05:35:12 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:40_第40话
+2026-12-20 05:35:12 - mkk_pika - main.py:194 - INFO - [episode:第40话      ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:35:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:12 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40']
+2026-12-20 05:35:14 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:41_第41话
+2026-12-20 05:35:14 - mkk_pika - main.py:194 - INFO - [episode:第41话      ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:35:14 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:14 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:14 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40', '41']
+2026-12-20 05:35:16 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:42_第42话
+2026-12-20 05:35:17 - mkk_pika - main.py:194 - INFO - [episode:第42话      ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:35:17 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:17 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:17 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40', '41', '42']
+2026-12-20 05:35:18 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:43_第43话
+2026-12-20 05:35:19 - mkk_pika - main.py:194 - INFO - [episode:第43话      ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:35:19 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:19 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:19 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31', '32', '33', '34', '35', '36', '37', '38', '39', '40', '41', '42', '43']
+2026-12-20 05:35:20 - mkk_pika - recover.py:50 - INFO - [11676] 第一次的Gal 恢复完成
+2026-12-20 05:35:20 - mkk_pika - main.py:98 - INFO - 开始检查战x恋是否存在未下载章节
+2026-12-20 05:35:20 - mkk_pika - main.py:113 - INFO - 正在下载:[战x恋]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:35:20 - mkk_pika - main.py:117 - INFO - [{'_id': '594aafaaeb86cc6126b8ce56', 'id': '594aafaaeb86cc6126b8ce56', 'order': 1, 'title': '第01话', 'updated_at': '2017-06-21T16:34:46.620Z'}, {'_id': '594aafaaeb86cc6126b8ce57', 'id': '594aafaaeb86cc6126b8ce57', 'order': 2, 'title': '第02话', 'updated_at': '2017-06-21T16:39:36.775Z'}, {'_id': '595bae0ca18d7f34070dbbb4', 'id': '595bae0ca18d7f34070dbbb4', 'order': 3, 'title': '第03话', 'updated_at': '2017-07-04T14:49:05.962Z'}, {'_id': '599566a8f7378b7859be4485', 'id': '599566a8f7378b7859be4485', 'order': 4, 'title': '第04话', 'updated_at': '2017-08-17T02:05:25.682Z'}, {'_id': '599566a8f7378b7859be4486', 'id': '599566a8f7378b7859be4486', 'order': 5, 'title': '第05话', 'updated_at': '2017-08-17T02:16:19.126Z'}, {'_id': '59dcdeb6ad4e5d69236c37cd', 'id': '59dcdeb6ad4e5d69236c37cd', 'order': 6, 'title': '第06话', 'updated_at': '2017-10-10T09:05:20.151Z'}, {'_id': '59dcdeb6ad4e5d69236c37ce', 'id': '59dcdeb6ad4e5d69236c37ce', 'order': 7, 'title': '第07话', 'updated_at': '2017-10-10T09:03:32.190Z'}, {'_id': '5a18e3e71c6f59567ff5f3aa', 'id': '5a18e3e71c6f59567ff5f3aa', 'order': 8, 'title': '第08话', 'updated_at': '2017-11-25T03:10:09.975Z'}, {'_id': '5a18e3e71c6f59567ff5f3ab', 'id': '5a18e3e71c6f59567ff5f3ab', 'order': 9, 'title': '第09话', 'updated_at': '2017-11-04T09:03:25.442Z'}, {'_id': '5a18e3e71c6f59567ff5f3ac', 'id': '5a18e3e71c6f59567ff5f3ac', 'order': 10, 'title': '第10话', 'updated_at': '2017-11-25T03:11:40.981Z'}]
+2026-12-20 05:35:21 - mkk_pika - main.py:166 - INFO - 找到 78 张图片在:1_第01话
+2026-12-20 05:35:24 - mkk_pika - main.py:194 - INFO - [episode:第01话      ] downloaded:    78, total:  78, progress:100%
+2026-12-20 05:35:24 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:24 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:24 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:35:25 - mkk_pika - main.py:166 - INFO - 找到 37 张图片在:2_第02话
+2026-12-20 05:35:27 - mkk_pika - main.py:194 - INFO - [episode:第02话      ] downloaded:    37, total:  37, progress:100%
+2026-12-20 05:35:27 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:27 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:27 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:35:28 - mkk_pika - main.py:166 - INFO - 找到 31 张图片在:3_第03话
+2026-12-20 05:35:30 - mkk_pika - main.py:194 - INFO - [episode:第03话      ] downloaded:    31, total:  31, progress:100%
+2026-12-20 05:35:30 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:30 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:30 - mkk_pika - database.py:313 - INFO - ['1', '2', '3']
+2026-12-20 05:35:32 - mkk_pika - main.py:166 - INFO - 找到 43 张图片在:4_第04话
+2026-12-20 05:35:33 - mkk_pika - main.py:194 - INFO - [episode:第04话      ] downloaded:    43, total:  43, progress:100%
+2026-12-20 05:35:33 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:33 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:33 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4']
+2026-12-20 05:35:35 - mkk_pika - main.py:166 - INFO - 找到 45 张图片在:5_第05话
+2026-12-20 05:35:37 - mkk_pika - main.py:194 - INFO - [episode:第05话      ] downloaded:    45, total:  45, progress:100%
+2026-12-20 05:35:37 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:37 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:37 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5']
+2026-12-20 05:35:38 - mkk_pika - main.py:166 - INFO - 找到 39 张图片在:6_第06话
+2026-12-20 05:35:40 - mkk_pika - main.py:194 - INFO - [episode:第06话      ] downloaded:    39, total:  39, progress:100%
+2026-12-20 05:35:40 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:40 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:40 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6']
+2026-12-20 05:35:41 - mkk_pika - main.py:166 - INFO - 找到 33 张图片在:7_第07话
+2026-12-20 05:35:43 - mkk_pika - main.py:194 - INFO - [episode:第07话      ] downloaded:    33, total:  33, progress:100%
+2026-12-20 05:35:43 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:43 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:43 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7']
+2026-12-20 05:35:45 - mkk_pika - main.py:166 - INFO - 找到 50 张图片在:8_第08话
+2026-12-20 05:35:47 - mkk_pika - main.py:194 - INFO - [episode:第08话      ] downloaded:    50, total:  50, progress:100%
+2026-12-20 05:35:47 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:47 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:47 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8']
+2026-12-20 05:35:49 - mkk_pika - main.py:166 - INFO - 找到 48 张图片在:9_第09话
+2026-12-20 05:35:50 - mkk_pika - main.py:194 - INFO - [episode:第09话      ] downloaded:    48, total:  48, progress:100%
+2026-12-20 05:35:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:50 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+2026-12-20 05:35:52 - mkk_pika - main.py:166 - INFO - 找到 38 张图片在:10_第10话
+2026-12-20 05:35:54 - mkk_pika - main.py:194 - INFO - [episode:第10话      ] downloaded:    38, total:  38, progress:100%
+2026-12-20 05:35:54 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:35:54 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:35:54 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+2026-12-20 05:35:55 - mkk_pika - recover.py:50 - INFO - [11677] 战x恋 恢复完成
+2026-12-20 05:35:55 - mkk_pika - main.py:98 - INFO - 开始检查クーマゾ! しつけて生徒会長是否存在未下载章节
+2026-12-20 05:35:55 - mkk_pika - main.py:113 - INFO - 正在下载:[クーマゾ! しつけて生徒会長]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:35:55 - mkk_pika - main.py:117 - INFO - [{'_id': '5a193530292ce463a8ba88b1', 'id': '5a193530292ce463a8ba88b1', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T06:24:31.978Z'}]
+2026-12-20 05:35:57 - mkk_pika - main.py:166 - INFO - 找到 210 张图片在:1_第1集
+2026-12-20 05:36:05 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   210, total: 210, progress:100%
+2026-12-20 05:36:05 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:05 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:05 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:06 - mkk_pika - recover.py:50 - INFO - [11678] クーマゾ! しつけて生徒会長 恢复完成
+2026-12-20 05:36:06 - mkk_pika - main.py:98 - INFO - 开始检查人妻だけど! 愛シテるっ!是否存在未下载章节
+2026-12-20 05:36:06 - mkk_pika - main.py:113 - INFO - 正在下载:[人妻だけど! 愛シテるっ!]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:06 - mkk_pika - main.py:117 - INFO - [{'_id': '5a19355e090994566da1e30c', 'id': '5a19355e090994566da1e30c', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T07:32:05.623Z'}]
+2026-12-20 05:36:07 - mkk_pika - main.py:166 - INFO - 找到 198 张图片在:1_第1集
+2026-12-20 05:36:15 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   198, total: 198, progress:100%
+2026-12-20 05:36:15 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:15 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:15 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:16 - mkk_pika - recover.py:50 - INFO - [11679] 人妻だけど! 愛シテるっ! 恢复完成
+2026-12-20 05:36:16 - mkk_pika - main.py:98 - INFO - 开始检查霊夢ちゃんとすけべする本 (東方Project)是否存在未下载章节
+2026-12-20 05:36:17 - mkk_pika - main.py:113 - INFO - 正在下载:[霊夢ちゃんとすけべする本 (東方Project)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:17 - mkk_pika - main.py:117 - INFO - [{'_id': '5a194c8d1bcef356a74b989b', 'id': '5a194c8d1bcef356a74b989b', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T10:37:15.114Z'}]
+2026-12-20 05:36:17 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:36:18 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:36:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:18 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:19 - mkk_pika - recover.py:50 - INFO - [11680] 霊夢ちゃんとすけべする本 (東方Project) 恢复完成
+2026-12-20 05:36:19 - mkk_pika - main.py:98 - INFO - 开始检查ご主人様の乳奴隷是否存在未下载章节
+2026-12-20 05:36:20 - mkk_pika - main.py:113 - INFO - 正在下载:[ご主人様の乳奴隷]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:20 - mkk_pika - main.py:117 - INFO - [{'_id': '5a194c9c46792a0e43ccd225', 'id': '5a194c9c46792a0e43ccd225', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T10:51:40.235Z'}]
+2026-12-20 05:36:21 - mkk_pika - main.py:166 - INFO - 找到 184 张图片在:1_第1集
+2026-12-20 05:36:27 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   184, total: 184, progress:100%
+2026-12-20 05:36:27 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:27 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:27 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:28 - mkk_pika - recover.py:50 - INFO - [11681] ご主人様の乳奴隷 恢复完成
+2026-12-20 05:36:28 - mkk_pika - main.py:98 - INFO - 开始检查なまプリン是否存在未下载章节
+2026-12-20 05:36:28 - mkk_pika - main.py:113 - INFO - 正在下载:[なまプリン]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:28 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1970dd0209c40e7f392c8a', 'id': '5a1970dd0209c40e7f392c8a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T11:15:00.282Z'}]
+2026-12-20 05:36:30 - mkk_pika - main.py:166 - INFO - 找到 209 张图片在:1_第1集
+2026-12-20 05:36:39 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   209, total: 209, progress:100%
+2026-12-20 05:36:39 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:39 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:39 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:40 - mkk_pika - recover.py:50 - INFO - [11682] なまプリン 恢复完成
+2026-12-20 05:36:40 - mkk_pika - main.py:98 - INFO - 开始检查学性壊姦是否存在未下载章节
+2026-12-20 05:36:40 - mkk_pika - main.py:113 - INFO - 正在下载:[学性壊姦]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:40 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1970eb46792a0e43ccd3ac', 'id': '5a1970eb46792a0e43ccd3ac', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T11:14:28.435Z'}]
+2026-12-20 05:36:42 - mkk_pika - main.py:166 - INFO - 找到 203 张图片在:1_第1集
+2026-12-20 05:36:50 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   203, total: 203, progress:100%
+2026-12-20 05:36:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:50 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:51 - mkk_pika - recover.py:50 - INFO - [11683] 学性壊姦 恢复完成
+2026-12-20 05:36:51 - mkk_pika - main.py:98 - INFO - 开始检查SCHOOL GIRL-フェイト・すずか・アリサ・学園調教本- (魔法少女リリカルなのは)是否存在未下载章节
+2026-12-20 05:36:51 - mkk_pika - main.py:113 - INFO - 正在下载:[SCHOOL GIRL-フェイト・すずか・アリサ・学園調教本- (魔法少女リリカルなのは)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:51 - mkk_pika - main.py:117 - INFO - [{'_id': '5a19714946792a0e43ccd47a', 'id': '5a19714946792a0e43ccd47a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T12:43:17.598Z'}]
+2026-12-20 05:36:52 - mkk_pika - main.py:166 - INFO - 找到 35 张图片在:1_第1集
+2026-12-20 05:36:53 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    35, total:  35, progress:100%
+2026-12-20 05:36:53 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:53 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:53 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:54 - mkk_pika - recover.py:50 - INFO - [11684] SCHOOL GIRL-フェイト・すずか・アリサ・学園調教本- (魔法少女リリカルなのは) 恢复完成
+2026-12-20 05:36:54 - mkk_pika - main.py:98 - INFO - 开始检查OVER-UPPER(とある科学の超電磁砲是否存在未下载章节
+2026-12-20 05:36:55 - mkk_pika - main.py:113 - INFO - 正在下载:[OVER-UPPER(とある科学の超電磁砲]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:55 - mkk_pika - main.py:117 - INFO - [{'_id': '5a198c9946792a0e43ccd57e', 'id': '5a198c9946792a0e43ccd57e', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T14:04:40.499Z'}]
+2026-12-20 05:36:55 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:1_第1集
+2026-12-20 05:36:57 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:36:57 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:57 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:57 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:36:58 - mkk_pika - recover.py:50 - INFO - [11685] OVER-UPPER(とある科学の超電磁砲 恢复完成
+2026-12-20 05:36:58 - mkk_pika - main.py:98 - INFO - 开始检查獣妖!~けもよう~ (コミックアンリアル 2017年10月号 Vol.69)  是否存在未下载章节
+2026-12-20 05:36:58 - mkk_pika - main.py:113 - INFO - 正在下载:[獣妖!~けもよう~ (コミックアンリアル 2017年10月号 Vol.69)  ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:36:58 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a26a31c6f59567ff5fa14', 'id': '5a1a26a31c6f59567ff5fa14', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T19:10:37.947Z'}]
+2026-12-20 05:36:58 - mkk_pika - main.py:166 - INFO - 找到 13 张图片在:1_第1集
+2026-12-20 05:36:59 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    13, total:  13, progress:100%
+2026-12-20 05:36:59 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:36:59 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:36:59 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:00 - mkk_pika - recover.py:50 - INFO - [11686] 獣妖!~けもよう~ (コミックアンリアル 2017年10月号 Vol.69)   恢复完成
+2026-12-20 05:37:00 - mkk_pika - main.py:98 - INFO - 开始检查酔蜜桃是否存在未下载章节
+2026-12-20 05:37:00 - mkk_pika - main.py:113 - INFO - 正在下载:[酔蜜桃]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:00 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a26bad726aa63f5b1d7bd', 'id': '5a1a26bad726aa63f5b1d7bd', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T17:43:35.455Z'}]
+2026-12-20 05:37:02 - mkk_pika - main.py:166 - INFO - 找到 204 张图片在:1_第1集
+2026-12-20 05:37:09 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   204, total: 204, progress:100%
+2026-12-20 05:37:09 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:09 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:09 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:10 - mkk_pika - recover.py:50 - INFO - [11687] 酔蜜桃 恢复完成
+2026-12-20 05:37:10 - mkk_pika - main.py:98 - INFO - 开始检查団長さんと錬金術師 (グランブルーファンタジー)是否存在未下载章节
+2026-12-20 05:37:10 - mkk_pika - main.py:113 - INFO - 正在下载:[団長さんと錬金術師 (グランブルーファンタジー)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:10 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a4f30292ce463a8ba8e94', 'id': '5a1a4f30292ce463a8ba8e94', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T04:12:59.748Z'}]
+2026-12-20 05:37:11 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:37:12 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:37:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:12 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:13 - mkk_pika - recover.py:50 - INFO - [11688] 団長さんと錬金術師 (グランブルーファンタジー) 恢复完成
+2026-12-20 05:37:13 - mkk_pika - main.py:98 - INFO - 开始检查ひしょのおしごと (アズールレーン)是否存在未下载章节
+2026-12-20 05:37:13 - mkk_pika - main.py:113 - INFO - 正在下载:[ひしょのおしごと (アズールレーン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:13 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a4f451bb5bc0e4ae45d83', 'id': '5a1a4f451bb5bc0e4ae45d83', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T04:29:21.551Z'}]
+2026-12-20 05:37:13 - mkk_pika - main.py:166 - INFO - 找到 34 张图片在:1_第1集
+2026-12-20 05:37:14 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    34, total:  34, progress:100%
+2026-12-20 05:37:14 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:14 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:14 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:15 - mkk_pika - recover.py:50 - INFO - [11689] ひしょのおしごと (アズールレーン) 恢复完成
+2026-12-20 05:37:15 - mkk_pika - main.py:98 - INFO - 开始检查(C92) 野外ノ雨音 其ノ弐 (艦隊これくしょん -艦これ-)是否存在未下载章节
+2026-12-20 05:37:16 - mkk_pika - main.py:113 - INFO - 正在下载:[(C92) 野外ノ雨音 其ノ弐 (艦隊これくしょん -艦これ-)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:16 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a4f8846792a0e43ccdaea', 'id': '5a1a4f8846792a0e43ccdaea', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T04:25:18.764Z'}]
+2026-12-20 05:37:16 - mkk_pika - main.py:166 - INFO - 找到 33 张图片在:1_第1集
+2026-12-20 05:37:17 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    33, total:  33, progress:100%
+2026-12-20 05:37:17 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:17 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:17 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:18 - mkk_pika - recover.py:50 - INFO - [11690] (C92) 野外ノ雨音 其ノ弐 (艦隊これくしょん -艦これ-) 恢复完成
+2026-12-20 05:37:18 - mkk_pika - main.py:98 - INFO - 开始检查LOVE IS FULL OF WONDERFUL COLOUR是否存在未下载章节
+2026-12-20 05:37:18 - mkk_pika - main.py:113 - INFO - 正在下载:[LOVE IS FULL OF WONDERFUL COLOUR]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:18 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a8c10ce05ef56560f3299', 'id': '5a1a8c10ce05ef56560f3299', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T08:45:54.012Z'}]
+2026-12-20 05:37:19 - mkk_pika - main.py:166 - INFO - 找到 48 张图片在:1_第1集
+2026-12-20 05:37:21 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    48, total:  48, progress:100%
+2026-12-20 05:37:21 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:21 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:21 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:22 - mkk_pika - recover.py:50 - INFO - [11691] LOVE IS FULL OF WONDERFUL COLOUR 恢复完成
+2026-12-20 05:37:22 - mkk_pika - main.py:98 - INFO - 开始检查通学ろ是否存在未下载章节
+2026-12-20 05:37:22 - mkk_pika - main.py:113 - INFO - 正在下载:[通学ろ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:22 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a8c24ce05ef56560f32cb', 'id': '5a1a8c24ce05ef56560f32cb', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T17:51:11.357Z'}]
+2026-12-20 05:37:23 - mkk_pika - main.py:166 - INFO - 找到 192 张图片在:1_第1集
+2026-12-20 05:37:31 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   192, total: 192, progress:100%
+2026-12-20 05:37:31 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:31 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:31 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:32 - mkk_pika - recover.py:50 - INFO - [11692] 通学ろ 恢复完成
+2026-12-20 05:37:32 - mkk_pika - main.py:98 - INFO - 开始检查C77冬コミ本表紙・佐天さん本是否存在未下载章节
+2026-12-20 05:37:32 - mkk_pika - main.py:113 - INFO - 正在下载:[C77冬コミ本表紙・佐天さん本]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:32 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a8c621bb5bc0e4ae45ece', 'id': '5a1a8c621bb5bc0e4ae45ece', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T09:08:41.132Z'}]
+2026-12-20 05:37:33 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:37:34 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:37:34 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:34 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:34 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:35 - mkk_pika - recover.py:50 - INFO - [11693] C77冬コミ本表紙・佐天さん本 恢复完成
+2026-12-20 05:37:35 - mkk_pika - main.py:98 - INFO - 开始检查人妻不信 〜淫欲に堕ちる爆乳達〜是否存在未下载章节
+2026-12-20 05:37:35 - mkk_pika - main.py:113 - INFO - 正在下载:[人妻不信 〜淫欲に堕ちる爆乳達〜]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:35 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a998f0209c40e7f393654', 'id': '5a1a998f0209c40e7f393654', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T09:53:07.863Z'}]
+2026-12-20 05:37:37 - mkk_pika - main.py:166 - INFO - 找到 193 张图片在:1_第1集
+2026-12-20 05:37:44 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   193, total: 193, progress:100%
+2026-12-20 05:37:44 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:44 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:44 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:45 - mkk_pika - recover.py:50 - INFO - [11694] 人妻不信 〜淫欲に堕ちる爆乳達〜 恢复完成
+2026-12-20 05:37:45 - mkk_pika - main.py:98 - INFO - 开始检查別冊コミックアンリアル 貞操観念逆転編是否存在未下载章节
+2026-12-20 05:37:45 - mkk_pika - main.py:113 - INFO - 正在下载:[別冊コミックアンリアル 貞操観念逆転編]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:45 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a99bb354ecb0e7926291d', 'id': '5a1a99bb354ecb0e7926291d', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T10:03:33.644Z'}]
+2026-12-20 05:37:46 - mkk_pika - main.py:166 - INFO - 找到 145 张图片在:1_第1集
+2026-12-20 05:37:51 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   145, total: 145, progress:100%
+2026-12-20 05:37:51 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:51 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:51 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:52 - mkk_pika - recover.py:50 - INFO - [11695] 別冊コミックアンリアル 貞操観念逆転編 恢复完成
+2026-12-20 05:37:52 - mkk_pika - main.py:98 - INFO - 开始检查FGO! Sukebebako是否存在未下载章节
+2026-12-20 05:37:52 - mkk_pika - main.py:113 - INFO - 正在下载:[FGO! Sukebebako]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:52 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a99cb1bb5bc0e4ae45f1a', 'id': '5a1a99cb1bb5bc0e4ae45f1a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T10:13:18.988Z'}]
+2026-12-20 05:37:53 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:1_第1集
+2026-12-20 05:37:54 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:37:54 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:37:54 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:37:54 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:37:55 - mkk_pika - recover.py:50 - INFO - [11696] FGO! Sukebebako 恢复完成
+2026-12-20 05:37:55 - mkk_pika - main.py:98 - INFO - 开始检查しょとうぶ是否存在未下载章节
+2026-12-20 05:37:55 - mkk_pika - main.py:113 - INFO - 正在下载:[しょとうぶ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:37:55 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a99da1bcef356a74b9f81', 'id': '5a1a99da1bcef356a74b9f81', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-25T18:53:42.404Z'}]
+2026-12-20 05:37:57 - mkk_pika - main.py:166 - INFO - 找到 203 张图片在:1_第1集
+2026-12-20 05:38:04 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   203, total: 203, progress:100%
+2026-12-20 05:38:04 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:04 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:04 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:05 - mkk_pika - recover.py:50 - INFO - [11697] しょとうぶ 恢复完成
+2026-12-20 05:38:05 - mkk_pika - main.py:98 - INFO - 开始检查三船美優の後悔是否存在未下载章节
+2026-12-20 05:38:05 - mkk_pika - main.py:113 - INFO - 正在下载:[三船美優の後悔]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:05 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a99e5354ecb0e792629b0', 'id': '5a1a99e5354ecb0e792629b0', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T10:32:17.847Z'}]
+2026-12-20 05:38:06 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:38:07 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:38:07 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:07 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:07 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:08 - mkk_pika - recover.py:50 - INFO - [11698] 三船美優の後悔 恢复完成
+2026-12-20 05:38:08 - mkk_pika - main.py:98 - INFO - 开始检查 鳥籠の彼女02 洩矢諏訪子編1 (東方Project)是否存在未下载章节
+2026-12-20 05:38:08 - mkk_pika - main.py:113 - INFO - 正在下载:[ 鳥籠の彼女02 洩矢諏訪子編1 (東方Project)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:08 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a99f31c6f59567ff5fc36', 'id': '5a1a99f31c6f59567ff5fc36', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T10:37:56.552Z'}]
+2026-12-20 05:38:08 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:1_第1集
+2026-12-20 05:38:09 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:38:09 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:09 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:09 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:10 - mkk_pika - recover.py:50 - INFO - [11699]  鳥籠の彼女02 洩矢諏訪子編1 (東方Project) 恢复完成
+2026-12-20 05:38:10 - mkk_pika - main.py:98 - INFO - 开始检查オレンジ 8Bit（DNF本子）是否存在未下载章节
+2026-12-20 05:38:10 - mkk_pika - main.py:113 - INFO - 正在下载:[オレンジ 8Bit（DNF本子）]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:10 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1a9a040209c40e7f393718', 'id': '5a1a9a040209c40e7f393718', 'order': 1, 'title': 'DF☆Cream', 'updated_at': '2017-11-10T15:28:29.050Z'}, {'_id': '5a1a9a040209c40e7f393719', 'id': '5a1a9a040209c40e7f393719', 'order': 2, 'title': '第2集', 'updated_at': '2017-11-10T15:31:16.019Z'}, {'_id': '5a1a9a040209c40e7f39371a', 'id': '5a1a9a040209c40e7f39371a', 'order': 3, 'title': '第3集', 'updated_at': '2017-11-10T15:33:33.306Z'}, {'_id': '5a1a9a040209c40e7f39371b', 'id': '5a1a9a040209c40e7f39371b', 'order': 4, 'title': '第4集', 'updated_at': '2017-11-10T15:36:09.906Z'}, {'_id': '5a1a9a040209c40e7f39371c', 'id': '5a1a9a040209c40e7f39371c', 'order': 5, 'title': '第5集', 'updated_at': '2017-11-10T15:37:46.867Z'}, {'_id': '5a1a9a040209c40e7f39371d', 'id': '5a1a9a040209c40e7f39371d', 'order': 6, 'title': '第6集', 'updated_at': '2017-11-10T15:40:08.112Z'}, {'_id': '5a1a9a040209c40e7f39371e', 'id': '5a1a9a040209c40e7f39371e', 'order': 7, 'title': '第7集', 'updated_at': '2017-11-10T15:58:26.681Z'}, {'_id': '5a1a9a040209c40e7f39371f', 'id': '5a1a9a040209c40e7f39371f', 'order': 8, 'title': '第8集', 'updated_at': '2017-11-10T15:59:12.426Z'}, {'_id': '5a1a9a040209c40e7f393720', 'id': '5a1a9a040209c40e7f393720', 'order': 9, 'title': '第9集', 'updated_at': '2017-11-10T16:02:12.867Z'}, {'_id': '5a1a9a040209c40e7f393721', 'id': '5a1a9a040209c40e7f393721', 'order': 10, 'title': '第10集', 'updated_at': '2017-11-10T16:02:30.255Z'}, {'_id': '5a1a9a040209c40e7f393722', 'id': '5a1a9a040209c40e7f393722', 'order': 11, 'title': '第11集', 'updated_at': '2017-11-10T16:03:29.538Z'}, {'_id': '5a1a9a040209c40e7f393723', 'id': '5a1a9a040209c40e7f393723', 'order': 12, 'title': '第12集', 'updated_at': '2017-11-10T16:05:21.864Z'}, {'_id': '5a1a9a040209c40e7f393724', 'id': '5a1a9a040209c40e7f393724', 'order': 13, 'title': '第13集（杂图部分）', 'updated_at': '2017-11-10T16:06:52.834Z'}, {'_id': '5a1a9a040209c40e7f393725', 'id': '5a1a9a040209c40e7f393725', 'order': 14, 'title': '第14集（杂图部分）', 'updated_at': '2017-11-10T16:09:29.036Z'}, {'_id': '5a1a9a040209c40e7f393726', 'id': '5a1a9a040209c40e7f393726', 'order': 15, 'title': '第15集', 'updated_at': '2017-11-10T16:11:23.254Z'}]
+2026-12-20 05:38:11 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:1_DF☆Cream
+2026-12-20 05:38:12 - mkk_pika - main.py:194 - INFO - [episode:DF☆Cream  ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:38:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:12 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:13 - mkk_pika - main.py:166 - INFO - 找到 40 张图片在:2_第2集
+2026-12-20 05:38:15 - mkk_pika - main.py:194 - INFO - [episode:第2集       ] downloaded:    40, total:  40, progress:100%
+2026-12-20 05:38:15 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:15 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:15 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:38:16 - mkk_pika - main.py:166 - INFO - 找到 40 张图片在:3_第3集
+2026-12-20 05:38:18 - mkk_pika - main.py:194 - INFO - [episode:第3集       ] downloaded:    40, total:  40, progress:100%
+2026-12-20 05:38:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:18 - mkk_pika - database.py:313 - INFO - ['1', '2', '3']
+2026-12-20 05:38:20 - mkk_pika - main.py:166 - INFO - 找到 40 张图片在:4_第4集
+2026-12-20 05:38:21 - mkk_pika - main.py:194 - INFO - [episode:第4集       ] downloaded:    40, total:  40, progress:100%
+2026-12-20 05:38:21 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:21 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:21 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4']
+2026-12-20 05:38:22 - mkk_pika - main.py:166 - INFO - 找到 33 张图片在:5_第5集
+2026-12-20 05:38:24 - mkk_pika - main.py:194 - INFO - [episode:第5集       ] downloaded:    33, total:  33, progress:100%
+2026-12-20 05:38:24 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:24 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:24 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5']
+2026-12-20 05:38:25 - mkk_pika - main.py:166 - INFO - 找到 59 张图片在:6_第6集
+2026-12-20 05:38:27 - mkk_pika - main.py:194 - INFO - [episode:第6集       ] downloaded:    59, total:  59, progress:100%
+2026-12-20 05:38:27 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:27 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:27 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6']
+2026-12-20 05:38:29 - mkk_pika - main.py:166 - INFO - 找到 15 张图片在:7_第7集
+2026-12-20 05:38:30 - mkk_pika - main.py:194 - INFO - [episode:第7集       ] downloaded:    15, total:  15, progress:100%
+2026-12-20 05:38:30 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:30 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:30 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7']
+2026-12-20 05:38:31 - mkk_pika - main.py:166 - INFO - 找到 34 张图片在:8_第8集
+2026-12-20 05:38:32 - mkk_pika - main.py:194 - INFO - [episode:第8集       ] downloaded:    34, total:  34, progress:100%
+2026-12-20 05:38:32 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:32 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:32 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8']
+2026-12-20 05:38:33 - mkk_pika - main.py:166 - INFO - 找到 25 张图片在:9_第9集
+2026-12-20 05:38:34 - mkk_pika - main.py:194 - INFO - [episode:第9集       ] downloaded:    25, total:  25, progress:100%
+2026-12-20 05:38:34 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:34 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:34 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+2026-12-20 05:38:36 - mkk_pika - main.py:166 - INFO - 找到 11 张图片在:10_第10集
+2026-12-20 05:38:36 - mkk_pika - main.py:194 - INFO - [episode:第10集      ] downloaded:    11, total:  11, progress:100%
+2026-12-20 05:38:36 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:36 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:36 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']
+2026-12-20 05:38:38 - mkk_pika - main.py:166 - INFO - 找到 16 张图片在:11_第11集
+2026-12-20 05:38:38 - mkk_pika - main.py:194 - INFO - [episode:第11集      ] downloaded:    16, total:  16, progress:100%
+2026-12-20 05:38:38 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:38 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:38 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11']
+2026-12-20 05:38:40 - mkk_pika - main.py:166 - INFO - 找到 67 张图片在:12_第12集
+2026-12-20 05:38:42 - mkk_pika - main.py:194 - INFO - [episode:第12集      ] downloaded:    67, total:  67, progress:100%
+2026-12-20 05:38:42 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:42 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:42 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+2026-12-20 05:38:43 - mkk_pika - main.py:166 - INFO - 找到 40 张图片在:13_第13集（杂图部分）
+2026-12-20 05:38:45 - mkk_pika - main.py:194 - INFO - [episode:第13集（杂图部分）] downloaded:    40, total:  40, progress:100%
+2026-12-20 05:38:45 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:45 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:45 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13']
+2026-12-20 05:38:46 - mkk_pika - main.py:166 - INFO - 找到 39 张图片在:14_第14集（杂图部分）
+2026-12-20 05:38:48 - mkk_pika - main.py:194 - INFO - [episode:第14集（杂图部分）] downloaded:    39, total:  39, progress:100%
+2026-12-20 05:38:48 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:48 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:48 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14']
+2026-12-20 05:38:49 - mkk_pika - main.py:166 - INFO - 找到 23 张图片在:15_第15集
+2026-12-20 05:38:50 - mkk_pika - main.py:194 - INFO - [episode:第15集      ] downloaded:    23, total:  23, progress:100%
+2026-12-20 05:38:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:50 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15']
+2026-12-20 05:38:51 - mkk_pika - recover.py:50 - INFO - [11700] オレンジ 8Bit（DNF本子） 恢复完成
+2026-12-20 05:38:51 - mkk_pika - main.py:98 - INFO - 开始检查翔鶴ともっともっとイチャイチャしたい!!是否存在未下载章节
+2026-12-20 05:38:51 - mkk_pika - main.py:113 - INFO - 正在下载:[翔鶴ともっともっとイチャイチャしたい!!]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:51 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad420ce05ef56560f34d1', 'id': '5a1ad420ce05ef56560f34d1', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T12:45:22.452Z'}]
+2026-12-20 05:38:52 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:1_第1集
+2026-12-20 05:38:53 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:38:53 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:53 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:53 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:54 - mkk_pika - recover.py:50 - INFO - [11701] 翔鶴ともっともっとイチャイチャしたい!! 恢复完成
+2026-12-20 05:38:54 - mkk_pika - main.py:98 - INFO - 开始检查マシュと夏休み (Fate/Grand Order)是否存在未下载章节
+2026-12-20 05:38:54 - mkk_pika - main.py:113 - INFO - 正在下载:[マシュと夏休み (Fate/Grand Order)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:54 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad4301bb5bc0e4ae46081', 'id': '5a1ad4301bb5bc0e4ae46081', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T12:49:35.209Z'}]
+2026-12-20 05:38:54 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:1_第1集
+2026-12-20 05:38:55 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:38:55 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:55 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:55 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:56 - mkk_pika - recover.py:50 - INFO - [11702] マシュと夏休み (Fate/Grand Order) 恢复完成
+2026-12-20 05:38:56 - mkk_pika - main.py:98 - INFO - 开始检查愛月撤灯 (Fate/Grand Order)是否存在未下载章节
+2026-12-20 05:38:57 - mkk_pika - main.py:113 - INFO - 正在下载:[愛月撤灯 (Fate/Grand Order)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:57 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad4ba292ce463a8ba9118', 'id': '5a1ad4ba292ce463a8ba9118', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T12:54:54.569Z'}]
+2026-12-20 05:38:57 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:38:58 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:38:58 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:38:58 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:38:58 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:38:59 - mkk_pika - recover.py:50 - INFO - [11703] 愛月撤灯 (Fate/Grand Order) 恢复完成
+2026-12-20 05:38:59 - mkk_pika - main.py:98 - INFO - 开始检查忍び母是否存在未下载章节
+2026-12-20 05:38:59 - mkk_pika - main.py:113 - INFO - 正在下载:[忍び母]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:38:59 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad4fa354ecb0e79262ab1', 'id': '5a1ad4fa354ecb0e79262ab1', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T13:00:51.211Z'}]
+2026-12-20 05:39:00 - mkk_pika - main.py:166 - INFO - 找到 25 张图片在:1_第1集
+2026-12-20 05:39:01 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    25, total:  25, progress:100%
+2026-12-20 05:39:01 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:01 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:01 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:02 - mkk_pika - recover.py:50 - INFO - [11704] 忍び母 恢复完成
+2026-12-20 05:39:02 - mkk_pika - main.py:98 - INFO - 开始检查月灯りからこんにちは是否存在未下载章节
+2026-12-20 05:39:02 - mkk_pika - main.py:113 - INFO - 正在下载:[月灯りからこんにちは]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:02 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad50ad726aa63f5b1dbd8', 'id': '5a1ad50ad726aa63f5b1dbd8', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T13:06:19.425Z'}]
+2026-12-20 05:39:03 - mkk_pika - main.py:166 - INFO - 找到 46 张图片在:1_第1集
+2026-12-20 05:39:05 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    46, total:  46, progress:100%
+2026-12-20 05:39:05 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:05 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:05 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:06 - mkk_pika - recover.py:50 - INFO - [11705] 月灯りからこんにちは 恢复完成
+2026-12-20 05:39:06 - mkk_pika - main.py:98 - INFO - 开始检查火入れ是否存在未下载章节
+2026-12-20 05:39:06 - mkk_pika - main.py:113 - INFO - 正在下载:[火入れ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:06 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ad54b0209c40e7f393a4c', 'id': '5a1ad54b0209c40e7f393a4c', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T14:44:25.140Z'}]
+2026-12-20 05:39:07 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:1_第1集
+2026-12-20 05:39:07 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:39:07 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:07 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:07 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:08 - mkk_pika - recover.py:50 - INFO - [11706] 火入れ 恢复完成
+2026-12-20 05:39:08 - mkk_pika - main.py:98 - INFO - 开始检查ありしひのちぎり (アイドルマスター シンデレラガールズ)是否存在未下载章节
+2026-12-20 05:39:09 - mkk_pika - main.py:113 - INFO - 正在下载:[ありしひのちぎり (アイドルマスター シンデレラガールズ)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:09 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1af98b090994566da1ece2', 'id': '5a1af98b090994566da1ece2', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T15:00:35.720Z'}]
+2026-12-20 05:39:09 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:1_第1集
+2026-12-20 05:39:10 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:39:10 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:10 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:10 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:11 - mkk_pika - recover.py:50 - INFO - [11707] ありしひのちぎり (アイドルマスター シンデレラガールズ) 恢复完成
+2026-12-20 05:39:11 - mkk_pika - main.py:98 - INFO - 开始检查M.I.J メイドインジャパン (COMIC LO 2017年08月号)是否存在未下载章节
+2026-12-20 05:39:11 - mkk_pika - main.py:113 - INFO - 正在下载:[M.I.J メイドインジャパン (COMIC LO 2017年08月号)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:11 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1af99aefcb6463db5b1917', 'id': '5a1af99aefcb6463db5b1917', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T15:28:17.767Z'}]
+2026-12-20 05:39:12 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:1_第1集
+2026-12-20 05:39:13 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:39:13 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:13 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:13 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:14 - mkk_pika - recover.py:50 - INFO - [11708] M.I.J メイドインジャパン (COMIC LO 2017年08月号) 恢复完成
+2026-12-20 05:39:14 - mkk_pika - main.py:98 - INFO - 开始检查母子SYNDROME是否存在未下载章节
+2026-12-20 05:39:14 - mkk_pika - main.py:113 - INFO - 正在下载:[母子SYNDROME]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:14 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6eca292ce463a8ba9327', 'id': '5a1b6eca292ce463a8ba9327', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T17:34:35.900Z'}]
+2026-12-20 05:39:14 - mkk_pika - main.py:166 - INFO - 找到 10 张图片在:1_第1集
+2026-12-20 05:39:15 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    10, total:  10, progress:100%
+2026-12-20 05:39:15 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:15 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:15 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:16 - mkk_pika - recover.py:50 - INFO - [11709] 母子SYNDROME 恢复完成
+2026-12-20 05:39:16 - mkk_pika - main.py:98 - INFO - 开始检查ご褒美はお母さんの身体で是否存在未下载章节
+2026-12-20 05:39:16 - mkk_pika - main.py:113 - INFO - 正在下载:[ご褒美はお母さんの身体で]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:16 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6eddefcb6463db5b19fd', 'id': '5a1b6eddefcb6463db5b19fd', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T17:39:46.243Z'}]
+2026-12-20 05:39:17 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:39:17 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:39:17 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:17 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:17 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:18 - mkk_pika - recover.py:50 - INFO - [11710] ご褒美はお母さんの身体で 恢复完成
+2026-12-20 05:39:18 - mkk_pika - main.py:98 - INFO - 开始检查母子DESTINY是否存在未下载章节
+2026-12-20 05:39:19 - mkk_pika - main.py:113 - INFO - 正在下载:[母子DESTINY]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:19 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6f2552c73263af85ea6a', 'id': '5a1b6f2552c73263af85ea6a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T17:57:14.786Z'}]
+2026-12-20 05:39:19 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:1_第1集
+2026-12-20 05:39:20 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:39:20 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:20 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:20 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:21 - mkk_pika - recover.py:50 - INFO - [11711] 母子DESTINY 恢复完成
+2026-12-20 05:39:21 - mkk_pika - main.py:98 - INFO - 开始检查黒手袋母娘の勃起管理是否存在未下载章节
+2026-12-20 05:39:21 - mkk_pika - main.py:113 - INFO - 正在下载:[黒手袋母娘の勃起管理]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:21 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6f50d726aa63f5b1ddb2', 'id': '5a1b6f50d726aa63f5b1ddb2', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T18:35:53.587Z'}]
+2026-12-20 05:39:22 - mkk_pika - main.py:166 - INFO - 找到 22 张图片在:1_第1集
+2026-12-20 05:39:23 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    22, total:  22, progress:100%
+2026-12-20 05:39:23 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:23 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:23 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:24 - mkk_pika - recover.py:50 - INFO - [11712] 黒手袋母娘の勃起管理 恢复完成
+2026-12-20 05:39:24 - mkk_pika - main.py:98 - INFO - 开始检查母子の日々 (ANGEL 倶楽部 2013年12月号) 是否存在未下载章节
+2026-12-20 05:39:24 - mkk_pika - main.py:113 - INFO - 正在下载:[母子の日々 (ANGEL 倶楽部 2013年12月号) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:24 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6f6452c73263af85ea86', 'id': '5a1b6f6452c73263af85ea86', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T18:37:50.259Z'}]
+2026-12-20 05:39:24 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:39:26 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:39:26 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:26 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:26 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:27 - mkk_pika - recover.py:50 - INFO - [11713] 母子の日々 (ANGEL 倶楽部 2013年12月号)  恢复完成
+2026-12-20 05:39:27 - mkk_pika - main.py:98 - INFO - 开始检查黒の淫乳 [中国翻訳]是否存在未下载章节
+2026-12-20 05:39:27 - mkk_pika - main.py:113 - INFO - 正在下载:[黒の淫乳 [中国翻訳]]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:27 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6f7852c73263af85ea9d', 'id': '5a1b6f7852c73263af85ea9d', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T19:02:28.420Z'}]
+2026-12-20 05:39:28 - mkk_pika - main.py:166 - INFO - 找到 185 张图片在:1_第1集
+2026-12-20 05:39:35 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   185, total: 185, progress:100%
+2026-12-20 05:39:35 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:35 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:35 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:36 - mkk_pika - recover.py:50 - INFO - [11714] 黒の淫乳 [中国翻訳] 恢复完成
+2026-12-20 05:39:36 - mkk_pika - main.py:98 - INFO - 开始检查桃尻女子是否存在未下载章节
+2026-12-20 05:39:36 - mkk_pika - main.py:113 - INFO - 正在下载:[桃尻女子]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:36 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6fac52c73263af85ec3f', 'id': '5a1b6fac52c73263af85ec3f', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T00:15:01.010Z'}]
+2026-12-20 05:39:38 - mkk_pika - main.py:166 - INFO - 找到 228 张图片在:1_第1集
+2026-12-20 05:39:46 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   228, total: 228, progress:100%
+2026-12-20 05:39:46 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:46 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:46 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:47 - mkk_pika - recover.py:50 - INFO - [11715] 桃尻女子 恢复完成
+2026-12-20 05:39:47 - mkk_pika - main.py:98 - INFO - 开始检查母が女になるところ (母が女になるところ是否存在未下载章节
+2026-12-20 05:39:47 - mkk_pika - main.py:113 - INFO - 正在下载:[母が女になるところ (母が女になるところ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:47 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1b6fd6d726aa63f5b1ddf5', 'id': '5a1b6fd6d726aa63f5b1ddf5', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-26T18:18:49.751Z'}]
+2026-12-20 05:39:47 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:39:48 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:39:48 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:48 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:48 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:49 - mkk_pika - recover.py:50 - INFO - [11716] 母が女になるところ (母が女になるところ 恢复完成
+2026-12-20 05:39:49 - mkk_pika - main.py:98 - INFO - 开始检查金箱開けたらローターが入っていた件について (アズールレーン)是否存在未下载章节
+2026-12-20 05:39:49 - mkk_pika - main.py:113 - INFO - 正在下载:[金箱開けたらローターが入っていた件について (アズールレーン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:49 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c0ce0090994566da1efdb', 'id': '5a1c0ce0090994566da1efdb', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T03:06:56.019Z'}]
+2026-12-20 05:39:50 - mkk_pika - main.py:166 - INFO - 找到 16 张图片在:1_第1集
+2026-12-20 05:39:50 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    16, total:  16, progress:100%
+2026-12-20 05:39:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:39:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:39:50 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:39:51 - mkk_pika - recover.py:50 - INFO - [11717] 金箱開けたらローターが入っていた件について (アズールレーン) 恢复完成
+2026-12-20 05:39:51 - mkk_pika - main.py:98 - INFO - 开始检查ナイロン100%是否存在未下载章节
+2026-12-20 05:39:51 - mkk_pika - main.py:113 - INFO - 正在下载:[ナイロン100%]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:39:51 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c0ddeefcb6463db5b1c18', 'id': '5a1c0ddeefcb6463db5b1c18', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T01:57:30.104Z'}]
+2026-12-20 05:39:53 - mkk_pika - main.py:166 - INFO - 找到 213 张图片在:1_第1集
+2026-12-20 05:40:00 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   213, total: 213, progress:100%
+2026-12-20 05:40:00 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:00 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:00 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:01 - mkk_pika - recover.py:50 - INFO - [11718] ナイロン100% 恢复完成
+2026-12-20 05:40:01 - mkk_pika - main.py:98 - INFO - 开始检查翼堕ツ (アイドルマスター ミリオンライブ!)是否存在未下载章节
+2026-12-20 05:40:02 - mkk_pika - main.py:113 - INFO - 正在下载:[翼堕ツ (アイドルマスター ミリオンライブ!)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:02 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c0dead726aa63f5b1dfd4', 'id': '5a1c0dead726aa63f5b1dfd4', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T09:33:56.532Z'}]
+2026-12-20 05:40:02 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:40:03 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:40:03 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:03 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:03 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:04 - mkk_pika - recover.py:50 - INFO - [11719] 翼堕ツ (アイドルマスター ミリオンライブ!) 恢复完成
+2026-12-20 05:40:04 - mkk_pika - main.py:98 - INFO - 开始检查十二月の鄙陋 (3月のライオン)是否存在未下载章节
+2026-12-20 05:40:04 - mkk_pika - main.py:113 - INFO - 正在下载:[十二月の鄙陋 (3月のライオン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:04 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c0df0d726aa63f5b1dff3', 'id': '5a1c0df0d726aa63f5b1dff3', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T09:41:52.989Z'}]
+2026-12-20 05:40:05 - mkk_pika - main.py:166 - INFO - 找到 28 张图片在:1_第1集
+2026-12-20 05:40:06 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    28, total:  28, progress:100%
+2026-12-20 05:40:06 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:06 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:06 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:07 - mkk_pika - recover.py:50 - INFO - [11720] 十二月の鄙陋 (3月のライオン) 恢复完成
+2026-12-20 05:40:07 - mkk_pika - main.py:98 - INFO - 开始检查少女の味覚是否存在未下载章节
+2026-12-20 05:40:07 - mkk_pika - main.py:113 - INFO - 正在下载:[少女の味覚]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:07 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c0e00354ecb0e79262eb4', 'id': '5a1c0e00354ecb0e79262eb4', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T09:51:03.606Z'}]
+2026-12-20 05:40:08 - mkk_pika - main.py:166 - INFO - 找到 180 张图片在:1_第1集
+2026-12-20 05:40:14 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   180, total: 180, progress:100%
+2026-12-20 05:40:14 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:14 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:14 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:15 - mkk_pika - recover.py:50 - INFO - [11721] 少女の味覚 恢复完成
+2026-12-20 05:40:15 - mkk_pika - main.py:98 - INFO - 开始检查反抗期ヌキのススメ(COMIC 高 2017年12月号)是否存在未下载章节
+2026-12-20 05:40:16 - mkk_pika - main.py:113 - INFO - 正在下载:[反抗期ヌキのススメ(COMIC 高 2017年12月号)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:16 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1c28321bcef356a74ba61b', 'id': '5a1c28321bcef356a74ba61b', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T14:41:06.140Z'}]
+2026-12-20 05:40:16 - mkk_pika - main.py:166 - INFO - 找到 25 张图片在:1_第1集
+2026-12-20 05:40:17 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    25, total:  25, progress:100%
+2026-12-20 05:40:17 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:17 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:17 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:18 - mkk_pika - recover.py:50 - INFO - [11722] 反抗期ヌキのススメ(COMIC 高 2017年12月号) 恢复完成
+2026-12-20 05:40:18 - mkk_pika - main.py:98 - INFO - 开始检查ワガママSTEADY (COMIC アンスリウム 027)是否存在未下载章节
+2026-12-20 05:40:18 - mkk_pika - main.py:113 - INFO - 正在下载:[ワガママSTEADY (COMIC アンスリウム 027)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:18 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1cbd37efcb6463db5b1efd', 'id': '5a1cbd37efcb6463db5b1efd', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T18:07:11.569Z'}]
+2026-12-20 05:40:19 - mkk_pika - main.py:166 - INFO - 找到 33 张图片在:1_第1集
+2026-12-20 05:40:20 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    33, total:  33, progress:100%
+2026-12-20 05:40:20 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:20 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:20 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:21 - mkk_pika - recover.py:50 - INFO - [11723] ワガママSTEADY (COMIC アンスリウム 027) 恢复完成
+2026-12-20 05:40:21 - mkk_pika - main.py:98 - INFO - 开始检查幼なママ＃4 (妹でいいの)是否存在未下载章节
+2026-12-20 05:40:21 - mkk_pika - main.py:113 - INFO - 正在下载:[幼なママ＃4 (妹でいいの)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:21 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1cbd8b090994566da1f1a6', 'id': '5a1cbd8b090994566da1f1a6', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T18:19:23.191Z'}]
+2026-12-20 05:40:22 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:40:23 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:40:23 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:23 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:23 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:24 - mkk_pika - recover.py:50 - INFO - [11724] 幼なママ＃4 (妹でいいの) 恢复完成
+2026-12-20 05:40:24 - mkk_pika - main.py:98 - INFO - 开始检查星空マリンライン是否存在未下载章节
+2026-12-20 05:40:24 - mkk_pika - main.py:113 - INFO - 正在下载:[星空マリンライン]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:24 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce30b354ecb0e79263196', 'id': '5a1ce30b354ecb0e79263196', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T02:51:09.437Z'}]
+2026-12-20 05:40:24 - mkk_pika - main.py:166 - INFO - 找到 35 张图片在:1_第1集
+2026-12-20 05:40:26 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    35, total:  35, progress:100%
+2026-12-20 05:40:26 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:26 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:26 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:27 - mkk_pika - recover.py:50 - INFO - [11725] 星空マリンライン 恢复完成
+2026-12-20 05:40:27 - mkk_pika - main.py:98 - INFO - 开始检查横須賀セクキャバ鎮守府是否存在未下载章节
+2026-12-20 05:40:27 - mkk_pika - main.py:113 - INFO - 正在下载:[横須賀セクキャバ鎮守府]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:27 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce31f090994566da1f26a', 'id': '5a1ce31f090994566da1f26a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T02:58:47.165Z'}]
+2026-12-20 05:40:28 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:1_第1集
+2026-12-20 05:40:29 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:40:29 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:29 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:29 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:30 - mkk_pika - recover.py:50 - INFO - [11726] 横須賀セクキャバ鎮守府 恢复完成
+2026-12-20 05:40:30 - mkk_pika - main.py:98 - INFO - 开始检查密愛母子是否存在未下载章节
+2026-12-20 05:40:30 - mkk_pika - main.py:113 - INFO - 正在下载:[密愛母子]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:30 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce33c52c73263af85f13c', 'id': '5a1ce33c52c73263af85f13c', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T19:21:50.144Z'}]
+2026-12-20 05:40:31 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:1_第1集
+2026-12-20 05:40:32 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:40:32 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:32 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:32 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:33 - mkk_pika - recover.py:50 - INFO - [11727] 密愛母子 恢复完成
+2026-12-20 05:40:33 - mkk_pika - main.py:98 - INFO - 开始检查Fate/Lewd Summoning是否存在未下载章节
+2026-12-20 05:40:33 - mkk_pika - main.py:113 - INFO - 正在下载:[Fate/Lewd Summoning]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:33 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce368090994566da1f28a', 'id': '5a1ce368090994566da1f28a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T03:02:25.799Z'}]
+2026-12-20 05:40:34 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:40:34 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:40:34 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:34 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:34 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:35 - mkk_pika - recover.py:50 - INFO - [11728] Fate/Lewd Summoning 恢复完成
+2026-12-20 05:40:35 - mkk_pika - main.py:98 - INFO - 开始检查豊乳エロ漫画家のお仕事是否存在未下载章节
+2026-12-20 05:40:36 - mkk_pika - main.py:113 - INFO - 正在下载:[豊乳エロ漫画家のお仕事]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:36 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce37646792a0e43cce3f3', 'id': '5a1ce37646792a0e43cce3f3', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T02:32:17.360Z'}]
+2026-12-20 05:40:37 - mkk_pika - main.py:166 - INFO - 找到 201 张图片在:1_第1集
+2026-12-20 05:40:45 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   201, total: 201, progress:100%
+2026-12-20 05:40:45 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:45 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:45 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:46 - mkk_pika - recover.py:50 - INFO - [11729] 豊乳エロ漫画家のお仕事 恢复完成
+2026-12-20 05:40:46 - mkk_pika - main.py:98 - INFO - 开始检查(C83) 本っ当に変態ですね!! (俺の妹がこんなに可愛いわけがない)是否存在未下载章节
+2026-12-20 05:40:46 - mkk_pika - main.py:113 - INFO - 正在下载:[(C83) 本っ当に変態ですね!! (俺の妹がこんなに可愛いわけがない)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:46 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1ce3891bb5bc0e4ae467da', 'id': '5a1ce3891bb5bc0e4ae467da', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T03:43:54.053Z'}]
+2026-12-20 05:40:47 - mkk_pika - main.py:166 - INFO - 找到 28 张图片在:1_第1集
+2026-12-20 05:40:48 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    28, total:  28, progress:100%
+2026-12-20 05:40:48 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:48 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:48 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:49 - mkk_pika - recover.py:50 - INFO - [11730] (C83) 本っ当に変態ですね!! (俺の妹がこんなに可愛いわけがない) 恢复完成
+2026-12-20 05:40:49 - mkk_pika - main.py:98 - INFO - 开始检查突子是否存在未下载章节
+2026-12-20 05:40:49 - mkk_pika - main.py:113 - INFO - 正在下载:[突子]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:49 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74211bb5bc0e4ae46a00', 'id': '5a1d74211bb5bc0e4ae46a00', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T11:31:02.028Z'}]
+2026-12-20 05:40:50 - mkk_pika - main.py:166 - INFO - 找到 32 张图片在:1_第1集
+2026-12-20 05:40:51 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    32, total:  32, progress:100%
+2026-12-20 05:40:51 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:51 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:51 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:52 - mkk_pika - recover.py:50 - INFO - [11731] 突子 恢复完成
+2026-12-20 05:40:52 - mkk_pika - main.py:98 - INFO - 开始检查転堕-tender- 終是否存在未下载章节
+2026-12-20 05:40:52 - mkk_pika - main.py:113 - INFO - 正在下载:[転堕-tender- 終]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:52 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74371bb5bc0e4ae46a22', 'id': '5a1d74371bb5bc0e4ae46a22', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T11:51:40.101Z'}]
+2026-12-20 05:40:53 - mkk_pika - main.py:166 - INFO - 找到 33 张图片在:1_第1集
+2026-12-20 05:40:54 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    33, total:  33, progress:100%
+2026-12-20 05:40:54 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:54 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:54 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:55 - mkk_pika - recover.py:50 - INFO - [11732] 転堕-tender- 終 恢复完成
+2026-12-20 05:40:55 - mkk_pika - main.py:98 - INFO - 开始检查败北催淫-博麗霊夢編-是否存在未下载章节
+2026-12-20 05:40:55 - mkk_pika - main.py:113 - INFO - 正在下载:[败北催淫-博麗霊夢編-]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:55 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d744e0209c40e7f39417f', 'id': '5a1d744e0209c40e7f39417f', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T12:08:42.822Z'}]
+2026-12-20 05:40:56 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:40:57 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:40:57 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:40:57 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:40:57 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:40:58 - mkk_pika - recover.py:50 - INFO - [11733] 败北催淫-博麗霊夢編- 恢复完成
+2026-12-20 05:40:58 - mkk_pika - main.py:98 - INFO - 开始检查巫女のいる町是否存在未下载章节
+2026-12-20 05:40:58 - mkk_pika - main.py:113 - INFO - 正在下载:[巫女のいる町]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:40:58 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d746446792a0e43cce6c6', 'id': '5a1d746446792a0e43cce6c6', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T13:16:45.746Z'}]
+2026-12-20 05:41:00 - mkk_pika - main.py:166 - INFO - 找到 198 张图片在:1_第1集
+2026-12-20 05:41:07 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   198, total: 198, progress:100%
+2026-12-20 05:41:07 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:07 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:07 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:08 - mkk_pika - recover.py:50 - INFO - [11734] 巫女のいる町 恢复完成
+2026-12-20 05:41:08 - mkk_pika - main.py:98 - INFO - 开始检查大都会のアダムとイウ是否存在未下载章节
+2026-12-20 05:41:09 - mkk_pika - main.py:113 - INFO - 正在下载:[大都会のアダムとイウ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:09 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d747ed726aa63f5b1e48e', 'id': '5a1d747ed726aa63f5b1e48e', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T19:33:25.641Z'}]
+2026-12-20 05:41:09 - mkk_pika - main.py:166 - INFO - 找到 11 张图片在:1_第1集
+2026-12-20 05:41:09 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    11, total:  11, progress:100%
+2026-12-20 05:41:09 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:09 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:09 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:10 - mkk_pika - recover.py:50 - INFO - [11735] 大都会のアダムとイウ 恢复完成
+2026-12-20 05:41:10 - mkk_pika - main.py:98 - INFO - 开始检查冬蟲夏想 (魔法少女アイ) 是否存在未下载章节
+2026-12-20 05:41:11 - mkk_pika - main.py:113 - INFO - 正在下载:[冬蟲夏想 (魔法少女アイ) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:11 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d749b1c6f59567ff605c9', 'id': '5a1d749b1c6f59567ff605c9', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T13:27:34.142Z'}]
+2026-12-20 05:41:11 - mkk_pika - main.py:166 - INFO - 找到 39 张图片在:1_第1集
+2026-12-20 05:41:13 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    39, total:  39, progress:100%
+2026-12-20 05:41:13 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:13 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:13 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:14 - mkk_pika - recover.py:50 - INFO - [11736] 冬蟲夏想 (魔法少女アイ)  恢复完成
+2026-12-20 05:41:14 - mkk_pika - main.py:98 - INFO - 开始检查阿虫樹是否存在未下载章节
+2026-12-20 05:41:14 - mkk_pika - main.py:113 - INFO - 正在下载:[阿虫樹]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:14 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74bace05ef56560f3dd6', 'id': '5a1d74bace05ef56560f3dd6', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T13:42:57.442Z'}]
+2026-12-20 05:41:14 - mkk_pika - main.py:166 - INFO - 找到 15 张图片在:1_第1集
+2026-12-20 05:41:15 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    15, total:  15, progress:100%
+2026-12-20 05:41:15 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:15 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:15 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:16 - mkk_pika - recover.py:50 - INFO - [11737] 阿虫樹 恢复完成
+2026-12-20 05:41:16 - mkk_pika - main.py:98 - INFO - 开始检查年齢変化アプリで犯り放題しちゃう話是否存在未下载章节
+2026-12-20 05:41:16 - mkk_pika - main.py:113 - INFO - 正在下载:[年齢変化アプリで犯り放題しちゃう話]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:16 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74c946792a0e43cce790', 'id': '5a1d74c946792a0e43cce790', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T13:47:14.673Z'}]
+2026-12-20 05:41:17 - mkk_pika - main.py:166 - INFO - 找到 31 张图片在:1_第1集
+2026-12-20 05:41:18 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    31, total:  31, progress:100%
+2026-12-20 05:41:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:18 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:19 - mkk_pika - recover.py:50 - INFO - [11738] 年齢変化アプリで犯り放題しちゃう話 恢复完成
+2026-12-20 05:41:19 - mkk_pika - main.py:98 - INFO - 开始检查銀乳 無濾過 (ローゼンメイデン)是否存在未下载章节
+2026-12-20 05:41:19 - mkk_pika - main.py:113 - INFO - 正在下载:[銀乳 無濾過 (ローゼンメイデン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:19 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74ddefcb6463db5b2208', 'id': '5a1d74ddefcb6463db5b2208', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T14:00:54.269Z'}]
+2026-12-20 05:41:19 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:41:20 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:41:20 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:20 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:20 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:21 - mkk_pika - recover.py:50 - INFO - [11739] 銀乳 無濾過 (ローゼンメイデン) 恢复完成
+2026-12-20 05:41:21 - mkk_pika - main.py:98 - INFO - 开始检查むつみさんの繁殖活動記録 番外編 (COMIC ペンギンクラブ山賊版 2016年10月号) 是否存在未下载章节
+2026-12-20 05:41:21 - mkk_pika - main.py:113 - INFO - 正在下载:[むつみさんの繁殖活動記録 番外編 (COMIC ペンギンクラブ山賊版 2016年10月号) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:21 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d74fb1c6f59567ff605f4', 'id': '5a1d74fb1c6f59567ff605f4', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T14:20:03.240Z'}]
+2026-12-20 05:41:22 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:1_第1集
+2026-12-20 05:41:23 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:41:23 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:23 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:23 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:24 - mkk_pika - recover.py:50 - INFO - [11740] むつみさんの繁殖活動記録 番外編 (COMIC ペンギンクラブ山賊版 2016年10月号)  恢复完成
+2026-12-20 05:41:24 - mkk_pika - main.py:98 - INFO - 开始检查わいせつという概念が消失した世界是否存在未下载章节
+2026-12-20 05:41:24 - mkk_pika - main.py:113 - INFO - 正在下载:[わいせつという概念が消失した世界]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:24 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d750ace05ef56560f3de8', 'id': '5a1d750ace05ef56560f3de8', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T14:23:53.666Z'}]
+2026-12-20 05:41:25 - mkk_pika - main.py:166 - INFO - 找到 51 张图片在:1_第1集
+2026-12-20 05:41:26 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    51, total:  51, progress:100%
+2026-12-20 05:41:26 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:26 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:26 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:27 - mkk_pika - recover.py:50 - INFO - [11741] わいせつという概念が消失した世界 恢复完成
+2026-12-20 05:41:27 - mkk_pika - main.py:98 - INFO - 开始检查居候先のおばさんにハメる! 是否存在未下载章节
+2026-12-20 05:41:28 - mkk_pika - main.py:113 - INFO - 正在下载:[居候先のおばさんにハメる! ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:28 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d75191c6f59567ff6060a', 'id': '5a1d75191c6f59567ff6060a', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T19:50:44.153Z'}]
+2026-12-20 05:41:28 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:1_第1集
+2026-12-20 05:41:29 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:41:29 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:29 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:29 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:30 - mkk_pika - recover.py:50 - INFO - [11742] 居候先のおばさんにハメる!  恢复完成
+2026-12-20 05:41:30 - mkk_pika - main.py:98 - INFO - 开始检查とりかえアプリver.Milf (COMIC マグナム X Vol.22)是否存在未下载章节
+2026-12-20 05:41:30 - mkk_pika - main.py:113 - INFO - 正在下载:[とりかえアプリver.Milf (COMIC マグナム X Vol.22)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:30 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d7527efcb6463db5b2220', 'id': '5a1d7527efcb6463db5b2220', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-27T19:52:19.563Z'}]
+2026-12-20 05:41:31 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:41:32 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:41:32 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:32 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:32 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:33 - mkk_pika - recover.py:50 - INFO - [11743] とりかえアプリver.Milf (COMIC マグナム X Vol.22) 恢复完成
+2026-12-20 05:41:33 - mkk_pika - main.py:98 - INFO - 开始检查まなは私のことだけ考えていればいいの (ドキドキ! プリキュア)【漢化】是否存在未下载章节
+2026-12-20 05:41:33 - mkk_pika - main.py:113 - INFO - 正在下载:[まなは私のことだけ考えていればいいの (ドキドキ! プリキュア)【漢化】]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:33 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1d755346792a0e43cce7b3', 'id': '5a1d755346792a0e43cce7b3', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T14:37:55.019Z'}]
+2026-12-20 05:41:33 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:41:34 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:41:34 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:34 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:34 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:35 - mkk_pika - recover.py:50 - INFO - [11744] まなは私のことだけ考えていればいいの (ドキドキ! プリキュア)【漢化】 恢复完成
+2026-12-20 05:41:35 - mkk_pika - main.py:98 - INFO - 开始检查レトロフィルム (COMlC 快楽天ビースト 2017年1月号)是否存在未下载章节
+2026-12-20 05:41:35 - mkk_pika - main.py:113 - INFO - 正在下载:[レトロフィルム (COMlC 快楽天ビースト 2017年1月号)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:35 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e13f11bb5bc0e4ae46c84', 'id': '5a1e13f11bb5bc0e4ae46c84', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T14:43:31.795Z'}]
+2026-12-20 05:41:36 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:1_第1集
+2026-12-20 05:41:36 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:41:36 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:36 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:36 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:37 - mkk_pika - recover.py:50 - INFO - [11745] レトロフィルム (COMlC 快楽天ビースト 2017年1月号) 恢复完成
+2026-12-20 05:41:37 - mkk_pika - main.py:98 - INFO - 开始检查甘えんぼ 好愛撒嬌是否存在未下载章节
+2026-12-20 05:41:38 - mkk_pika - main.py:113 - INFO - 正在下载:[甘えんぼ 好愛撒嬌]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:38 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e142a52c73263af85f6f5', 'id': '5a1e142a52c73263af85f6f5', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T15:13:09.557Z'}]
+2026-12-20 05:41:39 - mkk_pika - main.py:166 - INFO - 找到 197 张图片在:1_第1集
+2026-12-20 05:41:46 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   197, total: 197, progress:100%
+2026-12-20 05:41:46 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:46 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:46 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:47 - mkk_pika - recover.py:50 - INFO - [11746] 甘えんぼ 好愛撒嬌 恢复完成
+2026-12-20 05:41:47 - mkk_pika - main.py:98 - INFO - 开始检查Das Leiden von SchneeWeisschen是否存在未下载章节
+2026-12-20 05:41:47 - mkk_pika - main.py:113 - INFO - 正在下载:[Das Leiden von SchneeWeisschen]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:47 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e144a52c73263af85f7bd', 'id': '5a1e144a52c73263af85f7bd', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T15:37:23.461Z'}]
+2026-12-20 05:41:48 - mkk_pika - main.py:166 - INFO - 找到 25 张图片在:1_第1集
+2026-12-20 05:41:49 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    25, total:  25, progress:100%
+2026-12-20 05:41:49 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:49 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:49 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:50 - mkk_pika - recover.py:50 - INFO - [11747] Das Leiden von SchneeWeisschen 恢复完成
+2026-12-20 05:41:50 - mkk_pika - main.py:98 - INFO - 开始检查はちゅ ｖ えち是否存在未下载章节
+2026-12-20 05:41:50 - mkk_pika - main.py:113 - INFO - 正在下载:[はちゅ ｖ えち]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:50 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e145f1bcef356a74baca5', 'id': '5a1e145f1bcef356a74baca5', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T15:34:40.152Z'}]
+2026-12-20 05:41:52 - mkk_pika - main.py:166 - INFO - 找到 191 张图片在:1_第1集
+2026-12-20 05:41:58 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   191, total: 191, progress:100%
+2026-12-20 05:41:58 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:41:58 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:41:58 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:41:59 - mkk_pika - recover.py:50 - INFO - [11748] はちゅ ｖ えち 恢复完成
+2026-12-20 05:41:59 - mkk_pika - main.py:98 - INFO - 开始检查毒奶粉本子是否存在未下载章节
+2026-12-20 05:41:59 - mkk_pika - main.py:113 - INFO - 正在下载:[毒奶粉本子]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:41:59 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e14d4354ecb0e79263657', 'id': '5a1e14d4354ecb0e79263657', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T15:40:54.558Z'}, {'_id': '5a1e14d4354ecb0e79263658', 'id': '5a1e14d4354ecb0e79263658', 'order': 2, 'title': '第2集（杂图）', 'updated_at': '2017-11-28T15:48:06.263Z'}]
+2026-12-20 05:42:00 - mkk_pika - main.py:166 - INFO - 找到 23 张图片在:1_第1集
+2026-12-20 05:42:01 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    23, total:  23, progress:100%
+2026-12-20 05:42:01 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:01 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:01 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:03 - mkk_pika - main.py:166 - INFO - 找到 123 张图片在:2_第2集（杂图）
+2026-12-20 05:42:08 - mkk_pika - main.py:194 - INFO - [episode:第2集（杂图）   ] downloaded:   123, total: 123, progress:100%
+2026-12-20 05:42:08 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:08 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:08 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:42:09 - mkk_pika - recover.py:50 - INFO - [11749] 毒奶粉本子 恢复完成
+2026-12-20 05:42:09 - mkk_pika - main.py:98 - INFO - 开始检查 親友のカレシに犯された私～温泉旅館編～（36P）是否存在未下载章节
+2026-12-20 05:42:09 - mkk_pika - main.py:113 - INFO - 正在下载:[ 親友のカレシに犯された私～温泉旅館編～（36P）]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:09 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e14ed1bcef356a74bad68', 'id': '5a1e14ed1bcef356a74bad68', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T18:41:47.471Z'}]
+2026-12-20 05:42:09 - mkk_pika - main.py:166 - INFO - 找到 36 张图片在:1_第1集
+2026-12-20 05:42:11 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    36, total:  36, progress:100%
+2026-12-20 05:42:11 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:11 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:11 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:12 - mkk_pika - recover.py:50 - INFO - [11750]  親友のカレシに犯された私～温泉旅館編～（36P） 恢复完成
+2026-12-20 05:42:12 - mkk_pika - main.py:98 - INFO - 开始检查沖田さんだって恋がしたい是否存在未下载章节
+2026-12-20 05:42:12 - mkk_pika - main.py:113 - INFO - 正在下载:[沖田さんだって恋がしたい]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:12 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e6f3d0209c40e7f394552', 'id': '5a1e6f3d0209c40e7f394552', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T15:52:28.748Z'}]
+2026-12-20 05:42:12 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:42:13 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:42:13 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:13 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:13 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:14 - mkk_pika - recover.py:50 - INFO - [11751] 沖田さんだって恋がしたい 恢复完成
+2026-12-20 05:42:14 - mkk_pika - main.py:98 - INFO - 开始检查奥さまはiDOL -橘ありす編-是否存在未下载章节
+2026-12-20 05:42:14 - mkk_pika - main.py:113 - INFO - 正在下载:[奥さまはiDOL -橘ありす編-]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:14 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e6f501c6f59567ff609aa', 'id': '5a1e6f501c6f59567ff609aa', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T16:00:39.422Z'}]
+2026-12-20 05:42:15 - mkk_pika - main.py:166 - INFO - 找到 19 张图片在:1_第1集
+2026-12-20 05:42:16 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    19, total:  19, progress:100%
+2026-12-20 05:42:16 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:16 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:16 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:17 - mkk_pika - recover.py:50 - INFO - [11752] 奥さまはiDOL -橘ありす編- 恢复完成
+2026-12-20 05:42:17 - mkk_pika - main.py:98 - INFO - 开始检查ハジメテノアリス是否存在未下载章节
+2026-12-20 05:42:17 - mkk_pika - main.py:113 - INFO - 正在下载:[ハジメテノアリス]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:17 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e6f641bb5bc0e4ae46e2e', 'id': '5a1e6f641bb5bc0e4ae46e2e', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-28T16:08:29.395Z'}]
+2026-12-20 05:42:17 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:42:18 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:42:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:18 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:19 - mkk_pika - recover.py:50 - INFO - [11753] ハジメテノアリス 恢复完成
+2026-12-20 05:42:19 - mkk_pika - main.py:98 - INFO - 开始检查やさしいせかい 軟玉溫香的世界是否存在未下载章节
+2026-12-20 05:42:20 - mkk_pika - main.py:113 - INFO - 正在下载:[やさしいせかい 軟玉溫香的世界]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:20 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e6fb70209c40e7f3945b0', 'id': '5a1e6fb70209c40e7f3945b0', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T03:32:30.445Z'}]
+2026-12-20 05:42:21 - mkk_pika - main.py:166 - INFO - 找到 224 张图片在:1_第1集
+2026-12-20 05:42:29 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   224, total: 224, progress:100%
+2026-12-20 05:42:29 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:29 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:29 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:30 - mkk_pika - recover.py:50 - INFO - [11754] やさしいせかい 軟玉溫香的世界 恢复完成
+2026-12-20 05:42:30 - mkk_pika - main.py:98 - INFO - 开始检查挿入れたり突くせり 插入進去又突刺到底是否存在未下载章节
+2026-12-20 05:42:30 - mkk_pika - main.py:113 - INFO - 正在下载:[挿入れたり突くせり 插入進去又突刺到底]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:30 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1e6fd0090994566da1fa02', 'id': '5a1e6fd0090994566da1fa02', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T03:53:08.039Z'}]
+2026-12-20 05:42:32 - mkk_pika - main.py:166 - INFO - 找到 196 张图片在:1_第1集
+2026-12-20 05:42:39 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   196, total: 196, progress:100%
+2026-12-20 05:42:39 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:39 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:39 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:40 - mkk_pika - recover.py:50 - INFO - [11755] 挿入れたり突くせり 插入進去又突刺到底 恢复完成
+2026-12-20 05:42:40 - mkk_pika - main.py:98 - INFO - 开始检查コキたおしケモノおねえさん+4Pリーフレット是否存在未下载章节
+2026-12-20 05:42:40 - mkk_pika - main.py:113 - INFO - 正在下载:[コキたおしケモノおねえさん+4Pリーフレット]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:40 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1eac45354ecb0e79263a09', 'id': '5a1eac45354ecb0e79263a09', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T03:58:15.004Z'}]
+2026-12-20 05:42:41 - mkk_pika - main.py:166 - INFO - 找到 187 张图片在:1_第1集
+2026-12-20 05:42:48 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   187, total: 187, progress:100%
+2026-12-20 05:42:48 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:48 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:48 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:49 - mkk_pika - recover.py:50 - INFO - [11756] コキたおしケモノおねえさん+4Pリーフレット 恢复完成
+2026-12-20 05:42:49 - mkk_pika - main.py:98 - INFO - 开始检查水着鹿島と海辺でしましょ (艦隊これくしょん -艦これ-)是否存在未下载章节
+2026-12-20 05:42:50 - mkk_pika - main.py:113 - INFO - 正在下载:[水着鹿島と海辺でしましょ (艦隊これくしょん -艦これ-)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:50 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1eacb7ce05ef56560f4316', 'id': '5a1eacb7ce05ef56560f4316', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T11:53:29.933Z'}]
+2026-12-20 05:42:50 - mkk_pika - main.py:166 - INFO - 找到 23 张图片在:1_第1集
+2026-12-20 05:42:51 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    23, total:  23, progress:100%
+2026-12-20 05:42:51 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:42:51 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:42:51 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:42:52 - mkk_pika - recover.py:50 - INFO - [11757] 水着鹿島と海辺でしましょ (艦隊これくしょん -艦これ-) 恢复完成
+2026-12-20 05:42:52 - mkk_pika - main.py:98 - INFO - 开始检查クロカミダラ 清純的淫蕩女是否存在未下载章节
+2026-12-20 05:42:52 - mkk_pika - main.py:113 - INFO - 正在下载:[クロカミダラ 清純的淫蕩女]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:42:52 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1f63711bcef356a74bb22b', 'id': '5a1f63711bcef356a74bb22b', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T04:11:35.345Z'}]
+2026-12-20 05:42:54 - mkk_pika - main.py:166 - INFO - 找到 215 张图片在:1_第1集
+2026-12-20 05:43:01 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   215, total: 215, progress:100%
+2026-12-20 05:43:01 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:01 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:01 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:02 - mkk_pika - recover.py:50 - INFO - [11758] クロカミダラ 清純的淫蕩女 恢复完成
+2026-12-20 05:43:02 - mkk_pika - main.py:98 - INFO - 开始检查惹人憐愛的妳_いじらしいキミ是否存在未下载章节
+2026-12-20 05:43:03 - mkk_pika - main.py:113 - INFO - 正在下载:[惹人憐愛的妳_いじらしいキミ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:03 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1f63830209c40e7f394a05', 'id': '5a1f63830209c40e7f394a05', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T04:23:53.294Z'}]
+2026-12-20 05:43:04 - mkk_pika - main.py:166 - INFO - 找到 214 张图片在:1_第1集
+2026-12-20 05:43:12 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   214, total: 214, progress:100%
+2026-12-20 05:43:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:12 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:13 - mkk_pika - recover.py:50 - INFO - [11759] 惹人憐愛的妳_いじらしいキミ 恢复完成
+2026-12-20 05:43:13 - mkk_pika - main.py:98 - INFO - 开始检查パコラッシュ是否存在未下载章节
+2026-12-20 05:43:13 - mkk_pika - main.py:113 - INFO - 正在下载:[パコラッシュ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:13 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1f63a31bcef356a74bb305', 'id': '5a1f63a31bcef356a74bb305', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T04:10:32.248Z'}]
+2026-12-20 05:43:15 - mkk_pika - main.py:166 - INFO - 找到 238 张图片在:1_第1集
+2026-12-20 05:43:24 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   238, total: 238, progress:100%
+2026-12-20 05:43:24 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:24 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:24 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:25 - mkk_pika - recover.py:50 - INFO - [11760] パコラッシュ 恢复完成
+2026-12-20 05:43:25 - mkk_pika - main.py:98 - INFO - 开始检查 とらのあな限定特典是否存在未下载章节
+2026-12-20 05:43:25 - mkk_pika - main.py:113 - INFO - 正在下载:[ とらのあな限定特典]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:25 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2015630209c40e7f394dbc', 'id': '5a2015630209c40e7f394dbc', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T03:09:34.054Z'}]
+2026-12-20 05:43:25 - mkk_pika - main.py:166 - INFO - 找到 8 张图片在:1_第1集
+2026-12-20 05:43:26 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:     8, total:   8, progress:100%
+2026-12-20 05:43:26 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:26 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:26 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:27 - mkk_pika - recover.py:50 - INFO - [11761]  とらのあな限定特典 恢复完成
+2026-12-20 05:43:27 - mkk_pika - main.py:98 - INFO - 开始检查年増区育ちの豊島さん是否存在未下载章节
+2026-12-20 05:43:27 - mkk_pika - main.py:113 - INFO - 正在下载:[年増区育ちの豊島さん]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:27 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1f63c546792a0e43ccef87', 'id': '5a1f63c546792a0e43ccef87', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T13:10:15.877Z'}]
+2026-12-20 05:43:28 - mkk_pika - main.py:166 - INFO - 找到 184 张图片在:1_第1集
+2026-12-20 05:43:36 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   184, total: 184, progress:100%
+2026-12-20 05:43:36 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:36 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:36 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:37 - mkk_pika - recover.py:50 - INFO - [11762] 年増区育ちの豊島さん 恢复完成
+2026-12-20 05:43:37 - mkk_pika - main.py:98 - INFO - 开始检查イリヤといっしょにしよ是否存在未下载章节
+2026-12-20 05:43:37 - mkk_pika - main.py:113 - INFO - 正在下载:[イリヤといっしょにしよ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:37 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fcb6b0209c40e7f394c39', 'id': '5a1fcb6b0209c40e7f394c39', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T02:09:31.927Z'}]
+2026-12-20 05:43:38 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:1_第1集
+2026-12-20 05:43:39 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:43:39 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:39 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:39 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:40 - mkk_pika - recover.py:50 - INFO - [11763] イリヤといっしょにしよ 恢复完成
+2026-12-20 05:43:40 - mkk_pika - main.py:98 - INFO - 开始检查ヒミツしたいっ是否存在未下载章节
+2026-12-20 05:43:40 - mkk_pika - main.py:113 - INFO - 正在下载:[ヒミツしたいっ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:40 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fcba1d726aa63f5b1ef0c', 'id': '5a1fcba1d726aa63f5b1ef0c', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T16:03:36.165Z'}]
+2026-12-20 05:43:42 - mkk_pika - main.py:166 - INFO - 找到 228 张图片在:1_第1集
+2026-12-20 05:43:49 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   228, total: 228, progress:100%
+2026-12-20 05:43:49 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:49 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:49 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:50 - mkk_pika - recover.py:50 - INFO - [11764] ヒミツしたいっ 恢复完成
+2026-12-20 05:43:50 - mkk_pika - main.py:98 - INFO - 开始检查召ませ妹ギャル à la mode (コミック エグゼ 06) [Digital]  是否存在未下载章节
+2026-12-20 05:43:51 - mkk_pika - main.py:113 - INFO - 正在下载:[召ませ妹ギャル à la mode (コミック エグゼ 06) [Digital]  ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:51 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fcc2f46792a0e43ccf18b', 'id': '5a1fcc2f46792a0e43ccf18b', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T16:21:57.183Z'}]
+2026-12-20 05:43:51 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:43:52 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:43:52 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:52 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:52 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:53 - mkk_pika - recover.py:50 - INFO - [11765] 召ませ妹ギャル à la mode (コミック エグゼ 06) [Digital]   恢复完成
+2026-12-20 05:43:53 - mkk_pika - main.py:98 - INFO - 开始检查楪祈cg是否存在未下载章节
+2026-12-20 05:43:54 - mkk_pika - main.py:113 - INFO - 正在下载:[楪祈cg]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:54 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fd089354ecb0e79263fbc', 'id': '5a1fd089354ecb0e79263fbc', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-29T15:13:02.432Z'}]
+2026-12-20 05:43:54 - mkk_pika - main.py:166 - INFO - 找到 41 张图片在:1_第1集
+2026-12-20 05:43:56 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    41, total:  41, progress:100%
+2026-12-20 05:43:56 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:56 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:56 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:43:57 - mkk_pika - recover.py:50 - INFO - [11766] 楪祈cg 恢复完成
+2026-12-20 05:43:57 - mkk_pika - main.py:98 - INFO - 开始检查失禁★魔法少女 (Fate kaleid liner プリズマ☆イリヤ)是否存在未下载章节
+2026-12-20 05:43:57 - mkk_pika - main.py:113 - INFO - 正在下载:[失禁★魔法少女 (Fate kaleid liner プリズマ☆イリヤ)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:43:57 - mkk_pika - main.py:117 - INFO - [{'_id': '5a20b9d3292ce463a8baa565', 'id': '5a20b9d3292ce463a8baa565', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T00:51:37.552Z'}]
+2026-12-20 05:43:57 - mkk_pika - main.py:166 - INFO - 找到 32 张图片在:1_第1集
+2026-12-20 05:43:59 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    32, total:  32, progress:100%
+2026-12-20 05:43:59 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:43:59 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:43:59 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:00 - mkk_pika - recover.py:50 - INFO - [11767] 失禁★魔法少女 (Fate kaleid liner プリズマ☆イリヤ) 恢复完成
+2026-12-20 05:44:00 - mkk_pika - main.py:98 - INFO - 开始检查[ROC_1112出品]めぐみさんは息子の彼女是否存在未下载章节
+2026-12-20 05:44:00 - mkk_pika - main.py:113 - INFO - 正在下载:[[ROC_1112出品]めぐみさんは息子の彼女]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:00 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fd0d5d726aa63f5b1effe', 'id': '5a1fd0d5d726aa63f5b1effe', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T01:48:42.522Z'}]
+2026-12-20 05:44:02 - mkk_pika - main.py:166 - INFO - 找到 204 张图片在:1_第1集
+2026-12-20 05:44:10 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   204, total: 204, progress:100%
+2026-12-20 05:44:10 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:10 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:10 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:11 - mkk_pika - recover.py:50 - INFO - [11768] [ROC_1112出品]めぐみさんは息子の彼女 恢复完成
+2026-12-20 05:44:11 - mkk_pika - main.py:98 - INFO - 开始检查(C92) ケツから魔力を注ぐ本 (Fate/Grand Order) 是否存在未下载章节
+2026-12-20 05:44:11 - mkk_pika - main.py:113 - INFO - 正在下载:[(C92) ケツから魔力を注ぐ本 (Fate/Grand Order) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:11 - mkk_pika - main.py:117 - INFO - [{'_id': '5a1fd101d726aa63f5b1f0cc', 'id': '5a1fd101d726aa63f5b1f0cc', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T03:10:46.874Z'}]
+2026-12-20 05:44:12 - mkk_pika - main.py:166 - INFO - 找到 35 张图片在:1_第1集
+2026-12-20 05:44:13 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    35, total:  35, progress:100%
+2026-12-20 05:44:13 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:13 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:13 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:14 - mkk_pika - recover.py:50 - INFO - [11769] (C92) ケツから魔力を注ぐ本 (Fate/Grand Order)  恢复完成
+2026-12-20 05:44:14 - mkk_pika - main.py:98 - INFO - 开始检查 Kaerimichi nite是否存在未下载章节
+2026-12-20 05:44:14 - mkk_pika - main.py:113 - INFO - 正在下载:[ Kaerimichi nite]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:14 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2015b81c6f59567ff6106c', 'id': '5a2015b81c6f59567ff6106c', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T14:11:52.823Z'}]
+2026-12-20 05:44:15 - mkk_pika - main.py:166 - INFO - 找到 16 张图片在:1_第1集
+2026-12-20 05:44:15 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    16, total:  16, progress:100%
+2026-12-20 05:44:15 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:15 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:15 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:16 - mkk_pika - recover.py:50 - INFO - [11770]  Kaerimichi nite 恢复完成
+2026-12-20 05:44:16 - mkk_pika - main.py:98 - INFO - 开始检查(COMIC1☆12) FALLEN SAINT (Fate/Grand Order)是否存在未下载章节
+2026-12-20 05:44:17 - mkk_pika - main.py:113 - INFO - 正在下载:[(COMIC1☆12) FALLEN SAINT (Fate/Grand Order)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:17 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2015f0efcb6463db5b2c70', 'id': '5a2015f0efcb6463db5b2c70', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T03:21:17.468Z'}]
+2026-12-20 05:44:17 - mkk_pika - main.py:166 - INFO - 找到 30 张图片在:1_第1集
+2026-12-20 05:44:18 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    30, total:  30, progress:100%
+2026-12-20 05:44:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:18 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:19 - mkk_pika - recover.py:50 - INFO - [11771] (COMIC1☆12) FALLEN SAINT (Fate/Grand Order) 恢复完成
+2026-12-20 05:44:19 - mkk_pika - main.py:98 - INFO - 开始检查(C92) PEACEFUL DAYS (東方Project)是否存在未下载章节
+2026-12-20 05:44:19 - mkk_pika - main.py:113 - INFO - 正在下载:[(C92) PEACEFUL DAYS (東方Project)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:19 - mkk_pika - main.py:117 - INFO - [{'_id': '5a20161146792a0e43ccf2aa', 'id': '5a20161146792a0e43ccf2aa', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T03:29:07.919Z'}]
+2026-12-20 05:44:20 - mkk_pika - main.py:166 - INFO - 找到 28 张图片在:1_第1集
+2026-12-20 05:44:21 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    28, total:  28, progress:100%
+2026-12-20 05:44:21 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:21 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:21 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:22 - mkk_pika - recover.py:50 - INFO - [11772] (C92) PEACEFUL DAYS (東方Project) 恢复完成
+2026-12-20 05:44:22 - mkk_pika - main.py:98 - INFO - 开始检查 えっちで、ごめんね？是否存在未下载章节
+2026-12-20 05:44:22 - mkk_pika - main.py:113 - INFO - 正在下载:[ えっちで、ごめんね？]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:22 - mkk_pika - main.py:117 - INFO - [{'_id': '5a201676efcb6463db5b2c93', 'id': '5a201676efcb6463db5b2c93', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T09:04:39.861Z'}]
+2026-12-20 05:44:23 - mkk_pika - main.py:166 - INFO - 找到 120 张图片在:1_第1集
+2026-12-20 05:44:28 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   120, total: 120, progress:100%
+2026-12-20 05:44:28 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:28 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:28 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:29 - mkk_pika - recover.py:50 - INFO - [11773]  えっちで、ごめんね？ 恢复完成
+2026-12-20 05:44:29 - mkk_pika - main.py:98 - INFO - 开始检查ヤキモキつみきちゃん是否存在未下载章节
+2026-12-20 05:44:29 - mkk_pika - main.py:113 - INFO - 正在下载:[ヤキモキつみきちゃん]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:29 - mkk_pika - main.py:117 - INFO - [{'_id': '5a20b93e1c6f59567ff6121e', 'id': '5a20b93e1c6f59567ff6121e', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T14:47:38.244Z'}]
+2026-12-20 05:44:30 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:44:30 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:44:30 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:30 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:30 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:31 - mkk_pika - recover.py:50 - INFO - [11774] ヤキモキつみきちゃん 恢复完成
+2026-12-20 05:44:31 - mkk_pika - main.py:98 - INFO - 开始检查イルカに溺れる是否存在未下载章节
+2026-12-20 05:44:31 - mkk_pika - main.py:113 - INFO - 正在下载:[イルカに溺れる]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:31 - mkk_pika - main.py:117 - INFO - [{'_id': '5a20b94c090994566da20a77', 'id': '5a20b94c090994566da20a77', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T14:56:45.325Z'}]
+2026-12-20 05:44:32 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:44:33 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:44:33 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:33 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:33 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:34 - mkk_pika - recover.py:50 - INFO - [11775] イルカに溺れる 恢复完成
+2026-12-20 05:44:34 - mkk_pika - main.py:98 - INFO - 开始检查ハニー・サービス 甜美的．性愛服務是否存在未下载章节
+2026-12-20 05:44:34 - mkk_pika - main.py:113 - INFO - 正在下载:[ハニー・サービス 甜美的．性愛服務]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:34 - mkk_pika - main.py:117 - INFO - [{'_id': '5a20b96ad726aa63f5b1f43b', 'id': '5a20b96ad726aa63f5b1f43b', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T16:01:03.350Z'}]
+2026-12-20 05:44:36 - mkk_pika - main.py:166 - INFO - 找到 208 张图片在:1_第1集
+2026-12-20 05:44:42 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   208, total: 208, progress:100%
+2026-12-20 05:44:42 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:42 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:42 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:43 - mkk_pika - recover.py:50 - INFO - [11776] ハニー・サービス 甜美的．性愛服務 恢复完成
+2026-12-20 05:44:43 - mkk_pika - main.py:98 - INFO - 开始检查魔法少女の日常 (Fatekaleid liner プリズマ☆イリヤ)是否存在未下载章节
+2026-12-20 05:44:44 - mkk_pika - main.py:113 - INFO - 正在下载:[魔法少女の日常 (Fatekaleid liner プリズマ☆イリヤ)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:44 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2175e3efcb6463db5b323f', 'id': '5a2175e3efcb6463db5b323f', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T01:14:42.474Z'}]
+2026-12-20 05:44:44 - mkk_pika - main.py:166 - INFO - 找到 18 张图片在:1_第1集
+2026-12-20 05:44:45 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    18, total:  18, progress:100%
+2026-12-20 05:44:45 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:45 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:45 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:46 - mkk_pika - recover.py:50 - INFO - [11777] 魔法少女の日常 (Fatekaleid liner プリズマ☆イリヤ) 恢复完成
+2026-12-20 05:44:46 - mkk_pika - main.py:98 - INFO - 开始检查SCANDAL! Limited Edition + メロンブックス限定特典 + 密瓜限定特典是否存在未下载章节
+2026-12-20 05:44:46 - mkk_pika - main.py:113 - INFO - 正在下载:[SCANDAL! Limited Edition + メロンブックス限定特典 + 密瓜限定特典]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:46 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2176020209c40e7f395287', 'id': '5a2176020209c40e7f395287', 'order': 1, 'title': '第1集', 'updated_at': '2017-11-30T16:24:32.990Z'}]
+2026-12-20 05:44:47 - mkk_pika - main.py:166 - INFO - 找到 167 张图片在:1_第1集
+2026-12-20 05:44:52 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   167, total: 167, progress:100%
+2026-12-20 05:44:52 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:52 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:52 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:53 - mkk_pika - recover.py:50 - INFO - [11778] SCANDAL! Limited Edition + メロンブックス限定特典 + 密瓜限定特典 恢复完成
+2026-12-20 05:44:53 - mkk_pika - main.py:98 - INFO - 开始检查SISTER FRIEND(俺の妹がこんなにかわいいわけがない)是否存在未下载章节
+2026-12-20 05:44:54 - mkk_pika - main.py:113 - INFO - 正在下载:[SISTER FRIEND(俺の妹がこんなにかわいいわけがない)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:54 - mkk_pika - main.py:117 - INFO - [{'_id': '5a220bf60209c40e7f39553c', 'id': '5a220bf60209c40e7f39553c', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T17:48:26.960Z'}]
+2026-12-20 05:44:54 - mkk_pika - main.py:166 - INFO - 找到 32 张图片在:1_第1集
+2026-12-20 05:44:55 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    32, total:  32, progress:100%
+2026-12-20 05:44:55 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:55 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:55 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:44:56 - mkk_pika - recover.py:50 - INFO - [11779] SISTER FRIEND(俺の妹がこんなにかわいいわけがない) 恢复完成
+2026-12-20 05:44:56 - mkk_pika - main.py:98 - INFO - 开始检查AFTER_FLOWERS(あの日見た花の名前を僕達はまだ知らない)是否存在未下载章节
+2026-12-20 05:44:57 - mkk_pika - main.py:113 - INFO - 正在下载:[AFTER_FLOWERS(あの日見た花の名前を僕達はまだ知らない)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:44:57 - mkk_pika - main.py:117 - INFO - [{'_id': '5a220c57efcb6463db5b3452', 'id': '5a220c57efcb6463db5b3452', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T18:07:35.714Z'}]
+2026-12-20 05:44:58 - mkk_pika - main.py:166 - INFO - 找到 35 张图片在:1_第1集
+2026-12-20 05:44:59 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    35, total:  35, progress:100%
+2026-12-20 05:44:59 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:44:59 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:44:59 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:00 - mkk_pika - recover.py:50 - INFO - [11780] AFTER_FLOWERS(あの日見た花の名前を僕達はまだ知らない) 恢复完成
+2026-12-20 05:45:00 - mkk_pika - main.py:98 - INFO - 开始检查ハハボテ! 童顔巨乳お母さんが息子に孕まされて幸せになる話是否存在未下载章节
+2026-12-20 05:45:00 - mkk_pika - main.py:113 - INFO - 正在下载:[ハハボテ! 童顔巨乳お母さんが息子に孕まされて幸せになる話]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:00 - mkk_pika - main.py:117 - INFO - [{'_id': '5a220c7d292ce463a8baaae0', 'id': '5a220c7d292ce463a8baaae0', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T18:14:55.870Z'}]
+2026-12-20 05:45:01 - mkk_pika - main.py:166 - INFO - 找到 37 张图片在:1_第1集
+2026-12-20 05:45:02 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    37, total:  37, progress:100%
+2026-12-20 05:45:02 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:02 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:02 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:03 - mkk_pika - recover.py:50 - INFO - [11781] ハハボテ! 童顔巨乳お母さんが息子に孕まされて幸せになる話 恢复完成
+2026-12-20 05:45:03 - mkk_pika - main.py:98 - INFO - 开始检查マザーズサイド 放課後の妻たち是否存在未下载章节
+2026-12-20 05:45:03 - mkk_pika - main.py:113 - INFO - 正在下载:[マザーズサイド 放課後の妻たち]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:03 - mkk_pika - main.py:117 - INFO - [{'_id': '5a220c951bb5bc0e4ae48078', 'id': '5a220c951bb5bc0e4ae48078', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T18:27:29.773Z'}]
+2026-12-20 05:45:04 - mkk_pika - main.py:166 - INFO - 找到 24 张图片在:1_第1集
+2026-12-20 05:45:05 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    24, total:  24, progress:100%
+2026-12-20 05:45:05 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:05 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:05 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:06 - mkk_pika - recover.py:50 - INFO - [11782] マザーズサイド 放課後の妻たち 恢复完成
+2026-12-20 05:45:06 - mkk_pika - main.py:98 - INFO - 开始检查家庭教師のマドロス是否存在未下载章节
+2026-12-20 05:45:06 - mkk_pika - main.py:113 - INFO - 正在下载:[家庭教師のマドロス]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:06 - mkk_pika - main.py:117 - INFO - [{'_id': '5a220cd5efcb6463db5b3477', 'id': '5a220cd5efcb6463db5b3477', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T19:37:54.272Z'}]
+2026-12-20 05:45:06 - mkk_pika - main.py:166 - INFO - 找到 17 张图片在:1_第1集
+2026-12-20 05:45:07 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    17, total:  17, progress:100%
+2026-12-20 05:45:07 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:07 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:07 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:08 - mkk_pika - recover.py:50 - INFO - [11783] 家庭教師のマドロス 恢复完成
+2026-12-20 05:45:08 - mkk_pika - main.py:98 - INFO - 开始检查感じてないもん是否存在未下载章节
+2026-12-20 05:45:08 - mkk_pika - main.py:113 - INFO - 正在下载:[感じてないもん]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:08 - mkk_pika - main.py:117 - INFO - [{'_id': '5a22299a090994566da21056', 'id': '5a22299a090994566da21056', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T03:16:33.475Z'}]
+2026-12-20 05:45:10 - mkk_pika - main.py:166 - INFO - 找到 209 张图片在:1_第1集
+2026-12-20 05:45:17 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   209, total: 209, progress:100%
+2026-12-20 05:45:17 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:17 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:17 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:18 - mkk_pika - recover.py:50 - INFO - [11784] 感じてないもん 恢复完成
+2026-12-20 05:45:18 - mkk_pika - main.py:98 - INFO - 开始检查僕の大好きなおばさん是否存在未下载章节
+2026-12-20 05:45:19 - mkk_pika - main.py:113 - INFO - 正在下载:[僕の大好きなおばさん]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:19 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2229a6ce05ef56560f50ff', 'id': '5a2229a6ce05ef56560f50ff', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T03:54:39.453Z'}]
+2026-12-20 05:45:20 - mkk_pika - main.py:166 - INFO - 找到 196 张图片在:1_第1集
+2026-12-20 05:45:28 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   196, total: 196, progress:100%
+2026-12-20 05:45:28 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:28 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:28 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:29 - mkk_pika - recover.py:50 - INFO - [11785] 僕の大好きなおばさん 恢复完成
+2026-12-20 05:45:29 - mkk_pika - main.py:98 - INFO - 开始检查ウラモノ 地下淫情是否存在未下载章节
+2026-12-20 05:45:29 - mkk_pika - main.py:113 - INFO - 正在下载:[ウラモノ 地下淫情]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:29 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2229b21bcef356a74bbe99', 'id': '5a2229b21bcef356a74bbe99', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T04:04:06.843Z'}]
+2026-12-20 05:45:31 - mkk_pika - main.py:166 - INFO - 找到 209 张图片在:1_第1集
+2026-12-20 05:45:38 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   209, total: 209, progress:100%
+2026-12-20 05:45:38 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:38 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:38 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:39 - mkk_pika - recover.py:50 - INFO - [11786] ウラモノ 地下淫情 恢复完成
+2026-12-20 05:45:39 - mkk_pika - main.py:98 - INFO - 开始检查Help me! 美咲さん ～僕の美咲さん編～是否存在未下载章节
+2026-12-20 05:45:40 - mkk_pika - main.py:113 - INFO - 正在下载:[Help me! 美咲さん ～僕の美咲さん編～]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:40 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2229c3ce05ef56560f51c6', 'id': '5a2229c3ce05ef56560f51c6', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T19:08:57.220Z'}]
+2026-12-20 05:45:40 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:45:41 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:45:41 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:41 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:41 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:42 - mkk_pika - recover.py:50 - INFO - [11787] Help me! 美咲さん ～僕の美咲さん編～ 恢复完成
+2026-12-20 05:45:42 - mkk_pika - main.py:98 - INFO - 开始检查セミ・フレッド是否存在未下载章节
+2026-12-20 05:45:42 - mkk_pika - main.py:113 - INFO - 正在下载:[セミ・フレッド]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:42 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2229d4090994566da2112a', 'id': '5a2229d4090994566da2112a', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T20:04:37.418Z'}]
+2026-12-20 05:45:43 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:45:43 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:45:43 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:43 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:43 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:44 - mkk_pika - recover.py:50 - INFO - [11788] セミ・フレッド 恢复完成
+2026-12-20 05:45:44 - mkk_pika - main.py:98 - INFO - 开始检查银龙的黎明是否存在未下载章节
+2026-12-20 05:45:45 - mkk_pika - main.py:113 - INFO - 正在下载:[银龙的黎明]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:45:45 - mkk_pika - main.py:117 - INFO - [{'_id': '5a224835292ce463a8baacc8', 'id': '5a224835292ce463a8baacc8', 'order': 1, 'title': '第1本', 'updated_at': '2017-12-02T04:25:36.614Z'}, {'_id': '5a224835292ce463a8baacc9', 'id': '5a224835292ce463a8baacc9', 'order': 2, 'title': '第2本', 'updated_at': '2017-12-02T04:29:06.709Z'}, {'_id': '5a224835292ce463a8baacca', 'id': '5a224835292ce463a8baacca', 'order': 3, 'title': '第3本', 'updated_at': '2017-12-02T05:05:29.393Z'}, {'_id': '5a224835292ce463a8baaccb', 'id': '5a224835292ce463a8baaccb', 'order': 4, 'title': '第4本', 'updated_at': '2017-12-02T05:08:10.001Z'}]
+2026-12-20 05:45:46 - mkk_pika - main.py:166 - INFO - 找到 176 张图片在:1_第1本
+2026-12-20 05:45:52 - mkk_pika - main.py:194 - INFO - [episode:第1本       ] downloaded:   176, total: 176, progress:100%
+2026-12-20 05:45:52 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:45:52 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:45:52 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:45:55 - mkk_pika - main.py:166 - INFO - 找到 180 张图片在:2_第2本
+2026-12-20 05:46:00 - mkk_pika - main.py:194 - INFO - [episode:第2本       ] downloaded:   180, total: 180, progress:100%
+2026-12-20 05:46:00 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:00 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:00 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:46:03 - mkk_pika - main.py:166 - INFO - 找到 176 张图片在:3_第3本
+2026-12-20 05:46:09 - mkk_pika - main.py:194 - INFO - [episode:第3本       ] downloaded:   176, total: 176, progress:100%
+2026-12-20 05:46:09 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:09 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:09 - mkk_pika - database.py:313 - INFO - ['1', '2', '3']
+2026-12-20 05:46:11 - mkk_pika - main.py:166 - INFO - 找到 198 张图片在:4_第4本
+2026-12-20 05:46:18 - mkk_pika - main.py:194 - INFO - [episode:第4本       ] downloaded:   198, total: 198, progress:100%
+2026-12-20 05:46:18 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:18 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:18 - mkk_pika - database.py:313 - INFO - ['1', '2', '3', '4']
+2026-12-20 05:46:19 - mkk_pika - recover.py:50 - INFO - [11789] 银龙的黎明 恢复完成
+2026-12-20 05:46:19 - mkk_pika - main.py:98 - INFO - 开始检查奏さん、一緒に溺れてみませんか? (アイドルマスターシンデレラガールズ)是否存在未下载章节
+2026-12-20 05:46:19 - mkk_pika - main.py:113 - INFO - 正在下载:[奏さん、一緒に溺れてみませんか? (アイドルマスターシンデレラガールズ)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:19 - mkk_pika - main.py:117 - INFO - [{'_id': '5a227582090994566da21446', 'id': '5a227582090994566da21446', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T09:32:58.661Z'}]
+2026-12-20 05:46:20 - mkk_pika - main.py:166 - INFO - 找到 25 张图片在:1_第1集
+2026-12-20 05:46:21 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    25, total:  25, progress:100%
+2026-12-20 05:46:21 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:21 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:21 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:22 - mkk_pika - recover.py:50 - INFO - [11790] 奏さん、一緒に溺れてみませんか? (アイドルマスターシンデレラガールズ) 恢复完成
+2026-12-20 05:46:22 - mkk_pika - main.py:98 - INFO - 开始检查花の···妖精？ (コミックアンリアル)是否存在未下载章节
+2026-12-20 05:46:22 - mkk_pika - main.py:113 - INFO - 正在下载:[花の···妖精？ (コミックアンリアル)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:22 - mkk_pika - main.py:117 - INFO - [{'_id': '5a227599354ecb0e79264b7c', 'id': '5a227599354ecb0e79264b7c', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-01T20:13:39.712Z'}]
+2026-12-20 05:46:23 - mkk_pika - main.py:166 - INFO - 找到 21 张图片在:1_第1集
+2026-12-20 05:46:24 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    21, total:  21, progress:100%
+2026-12-20 05:46:24 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:24 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:24 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:25 - mkk_pika - recover.py:50 - INFO - [11791] 花の···妖精？ (コミックアンリアル) 恢复完成
+2026-12-20 05:46:25 - mkk_pika - main.py:98 - INFO - 开始检查デビルなチェリー是否存在未下载章节
+2026-12-20 05:46:25 - mkk_pika - main.py:113 - INFO - 正在下载:[デビルなチェリー]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:25 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2275a8efcb6463db5b3748', 'id': '5a2275a8efcb6463db5b3748', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T04:26:51.019Z'}]
+2026-12-20 05:46:26 - mkk_pika - main.py:166 - INFO - 找到 180 张图片在:1_第1集
+2026-12-20 05:46:33 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   180, total: 180, progress:100%
+2026-12-20 05:46:33 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:33 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:33 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:34 - mkk_pika - recover.py:50 - INFO - [11792] デビルなチェリー 恢复完成
+2026-12-20 05:46:34 - mkk_pika - main.py:98 - INFO - 开始检查血まみれエッチ是否存在未下载章节
+2026-12-20 05:46:35 - mkk_pika - main.py:113 - INFO - 正在下载:[血まみれエッチ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:35 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2275b41c6f59567ff61adb', 'id': '5a2275b41c6f59567ff61adb', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T04:33:00.638Z'}]
+2026-12-20 05:46:36 - mkk_pika - main.py:166 - INFO - 找到 216 张图片在:1_第1集
+2026-12-20 05:46:45 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   216, total: 216, progress:100%
+2026-12-20 05:46:45 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:45 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:45 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:46 - mkk_pika - recover.py:50 - INFO - [11793] 血まみれエッチ 恢复完成
+2026-12-20 05:46:46 - mkk_pika - main.py:98 - INFO - 开始检查水の女神さまの受難 (この素晴らしい世界に祝福を!)是否存在未下载章节
+2026-12-20 05:46:46 - mkk_pika - main.py:113 - INFO - 正在下载:[水の女神さまの受難 (この素晴らしい世界に祝福を!)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:46 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2276091c6f59567ff61bb6', 'id': '5a2276091c6f59567ff61bb6', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T09:40:42.634Z'}]
+2026-12-20 05:46:46 - mkk_pika - main.py:166 - INFO - 找到 26 张图片在:1_第1集
+2026-12-20 05:46:47 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    26, total:  26, progress:100%
+2026-12-20 05:46:47 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:47 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:47 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:48 - mkk_pika - recover.py:50 - INFO - [11794] 水の女神さまの受難 (この素晴らしい世界に祝福を!) 恢复完成
+2026-12-20 05:46:48 - mkk_pika - main.py:98 - INFO - 开始检查俺とタマモとマイルーム 是否存在未下载章节
+2026-12-20 05:46:49 - mkk_pika - main.py:113 - INFO - 正在下载:[俺とタマモとマイルーム ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:49 - mkk_pika - main.py:117 - INFO - [{'_id': '5a22764b1bcef356a74bc1df', 'id': '5a22764b1bcef356a74bc1df', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T05:32:23.157Z'}]
+2026-12-20 05:46:49 - mkk_pika - main.py:166 - INFO - 找到 14 张图片在:1_第1集
+2026-12-20 05:46:50 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    14, total:  14, progress:100%
+2026-12-20 05:46:50 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:46:50 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:46:50 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:46:51 - mkk_pika - recover.py:50 - INFO - [11795] 俺とタマモとマイルーム  恢复完成
+2026-12-20 05:46:51 - mkk_pika - main.py:98 - INFO - 开始检查愛がいっぱい エロはおっぱい是否存在未下载章节
+2026-12-20 05:46:51 - mkk_pika - main.py:113 - INFO - 正在下载:[愛がいっぱい エロはおっぱい]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:46:51 - mkk_pika - main.py:117 - INFO - [{'_id': '5a22d088090994566da216b6', 'id': '5a22d088090994566da216b6', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T04:46:11.680Z'}]
+2026-12-20 05:46:53 - mkk_pika - main.py:166 - INFO - 找到 212 张图片在:1_第1集
+2026-12-20 05:47:02 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   212, total: 212, progress:100%
+2026-12-20 05:47:02 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:02 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:02 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:03 - mkk_pika - recover.py:50 - INFO - [11796] 愛がいっぱい エロはおっぱい 恢复完成
+2026-12-20 05:47:03 - mkk_pika - main.py:98 - INFO - 开始检查魔悦に堕ちた王国 ～王女淫辱是否存在未下载章节
+2026-12-20 05:47:03 - mkk_pika - main.py:113 - INFO - 正在下载:[魔悦に堕ちた王国 ～王女淫辱]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:03 - mkk_pika - main.py:117 - INFO - [{'_id': '5a8ce1dc952bd267b268d517', 'id': '5a8ce1dc952bd267b268d517', 'order': 1, 'title': '第1集', 'updated_at': '2018-02-19T10:46:51.398Z'}]
+2026-12-20 05:47:05 - mkk_pika - main.py:166 - INFO - 找到 207 张图片在:1_第1集
+2026-12-20 05:47:13 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   207, total: 207, progress:100%
+2026-12-20 05:47:13 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:13 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:13 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:14 - mkk_pika - recover.py:50 - INFO - [11797] 魔悦に堕ちた王国 ～王女淫辱 恢复完成
+2026-12-20 05:47:14 - mkk_pika - main.py:98 - INFO - 开始检查俺とタマモと幸せ四畳半 (Fate/Grand Order)是否存在未下载章节
+2026-12-20 05:47:15 - mkk_pika - main.py:113 - INFO - 正在下载:[俺とタマモと幸せ四畳半 (Fate/Grand Order)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:15 - mkk_pika - main.py:117 - INFO - [{'_id': '5a22d139090994566da21792', 'id': '5a22d139090994566da21792', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T05:37:45.170Z'}]
+2026-12-20 05:47:15 - mkk_pika - main.py:166 - INFO - 找到 23 张图片在:1_第1集
+2026-12-20 05:47:16 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    23, total:  23, progress:100%
+2026-12-20 05:47:16 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:16 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:16 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:17 - mkk_pika - recover.py:50 - INFO - [11798] 俺とタマモと幸せ四畳半 (Fate/Grand Order) 恢复完成
+2026-12-20 05:47:17 - mkk_pika - main.py:98 - INFO - 开始检查快楽人形イデオロギー是否存在未下载章节
+2026-12-20 05:47:17 - mkk_pika - main.py:113 - INFO - 正在下载:[快楽人形イデオロギー]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:17 - mkk_pika - main.py:117 - INFO - [{'_id': '5a22d150efcb6463db5b3a13', 'id': '5a22d150efcb6463db5b3a13', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-02T09:55:49.592Z'}, {'_id': '5a22d150efcb6463db5b3a14', 'id': '5a22d150efcb6463db5b3a14', 'order': 2, 'title': '生肉', 'updated_at': '2017-12-02T10:45:11.636Z'}]
+2026-12-20 05:47:19 - mkk_pika - main.py:166 - INFO - 找到 169 张图片在:1_第1集
+2026-12-20 05:47:25 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   169, total: 169, progress:100%
+2026-12-20 05:47:25 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:25 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:25 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:27 - mkk_pika - main.py:166 - INFO - 找到 171 张图片在:2_生肉
+2026-12-20 05:47:33 - mkk_pika - main.py:194 - INFO - [episode:生肉        ] downloaded:   171, total: 171, progress:100%
+2026-12-20 05:47:33 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:33 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:33 - mkk_pika - database.py:313 - INFO - ['1', '2']
+2026-12-20 05:47:34 - mkk_pika - recover.py:50 - INFO - [11799] 快楽人形イデオロギー 恢复完成
+2026-12-20 05:47:34 - mkk_pika - main.py:98 - INFO - 开始检查姉季折々 第4话是否存在未下载章节
+2026-12-20 05:47:34 - mkk_pika - main.py:113 - INFO - 正在下载:[姉季折々 第4话]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:34 - mkk_pika - main.py:117 - INFO - [{'_id': '5a239fdf1bb5bc0e4ae488b7', 'id': '5a239fdf1bb5bc0e4ae488b7', 'order': 1, 'title': '第4话', 'updated_at': '2017-12-02T11:52:46.902Z'}]
+2026-12-20 05:47:35 - mkk_pika - main.py:166 - INFO - 找到 35 张图片在:1_第4话
+2026-12-20 05:47:37 - mkk_pika - main.py:194 - INFO - [episode:第4话       ] downloaded:    35, total:  35, progress:100%
+2026-12-20 05:47:37 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:37 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:37 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:38 - mkk_pika - recover.py:50 - INFO - [11800] 姉季折々 第4话 恢复完成
+2026-12-20 05:47:38 - mkk_pika - main.py:98 - INFO - 开始检查ずぶ濡れ制服娘に媚薬を飲ませて連続中出し～るみちゃんは欲求不満～ 是否存在未下载章节
+2026-12-20 05:47:38 - mkk_pika - main.py:113 - INFO - 正在下载:[ずぶ濡れ制服娘に媚薬を飲ませて連続中出し～るみちゃんは欲求不満～ ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:38 - mkk_pika - main.py:117 - INFO - [{'_id': '5a23a003354ecb0e79265088', 'id': '5a23a003354ecb0e79265088', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T02:43:06.075Z'}]
+2026-12-20 05:47:39 - mkk_pika - main.py:166 - INFO - 找到 20 张图片在:1_第1集
+2026-12-20 05:47:39 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    20, total:  20, progress:100%
+2026-12-20 05:47:39 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:39 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:39 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:40 - mkk_pika - recover.py:50 - INFO - [11801] ずぶ濡れ制服娘に媚薬を飲ませて連続中出し～るみちゃんは欲求不満～  恢复完成
+2026-12-20 05:47:40 - mkk_pika - main.py:98 - INFO - 开始检查アズールラバーズ 扶桑&山城 vol.01 (アズールレーン)是否存在未下载章节
+2026-12-20 05:47:41 - mkk_pika - main.py:113 - INFO - 正在下载:[アズールラバーズ 扶桑&山城 vol.01 (アズールレーン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:41 - mkk_pika - main.py:117 - INFO - [{'_id': '5a240ae6354ecb0e79265247', 'id': '5a240ae6354ecb0e79265247', 'order': 1, 'title': '嗯~~~~~且看且珍惜', 'updated_at': '2017-12-03T13:45:32.514Z'}]
+2026-12-20 05:47:41 - mkk_pika - main.py:166 - INFO - 找到 27 张图片在:1_嗯~~~~~且看且珍惜
+2026-12-20 05:47:42 - mkk_pika - main.py:194 - INFO - [episode:嗯~~~~~且看且珍惜] downloaded:    27, total:  27, progress:100%
+2026-12-20 05:47:42 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:42 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:42 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:43 - mkk_pika - recover.py:50 - INFO - [11802] アズールラバーズ 扶桑&山城 vol.01 (アズールレーン) 恢复完成
+2026-12-20 05:47:43 - mkk_pika - main.py:98 - INFO - 开始检查マヴカレ魔法少女! Change of Heart 變性交換魔法少女 [中国翻訳]是否存在未下载章节
+2026-12-20 05:47:43 - mkk_pika - main.py:113 - INFO - 正在下载:[マヴカレ魔法少女! Change of Heart 變性交換魔法少女 [中国翻訳]]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:43 - mkk_pika - main.py:117 - INFO - [{'_id': '5a24a96bce05ef56560f5cc6', 'id': '5a24a96bce05ef56560f5cc6', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T16:41:00.810Z'}]
+2026-12-20 05:47:45 - mkk_pika - main.py:166 - INFO - 找到 193 张图片在:1_第1集
+2026-12-20 05:47:53 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   193, total: 193, progress:100%
+2026-12-20 05:47:53 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:47:53 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:47:53 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:47:54 - mkk_pika - recover.py:50 - INFO - [11803] マヴカレ魔法少女! Change of Heart 變性交換魔法少女 [中国翻訳] 恢复完成
+2026-12-20 05:47:54 - mkk_pika - main.py:98 - INFO - 开始检查补档ちぇんじで！是否存在未下载章节
+2026-12-20 05:47:54 - mkk_pika - main.py:113 - INFO - 正在下载:[补档ちぇんじで！]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:47:54 - mkk_pika - main.py:117 - INFO - [{'_id': '5a24a9ba1bcef356a74bcc82', 'id': '5a24a9ba1bcef356a74bcc82', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T18:20:04.267Z'}]
+2026-12-20 05:47:56 - mkk_pika - main.py:166 - INFO - 找到 203 张图片在:1_第1集
+2026-12-20 05:48:04 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   203, total: 203, progress:100%
+2026-12-20 05:48:04 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:04 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:04 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:05 - mkk_pika - recover.py:50 - INFO - [11804] 补档ちぇんじで！ 恢复完成
+2026-12-20 05:48:05 - mkk_pika - main.py:98 - INFO - 开始检查HA-HA是否存在未下载章节
+2026-12-20 05:48:05 - mkk_pika - main.py:113 - INFO - 正在下载:[HA-HA]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:05 - mkk_pika - main.py:117 - INFO - [{'_id': '5a24a9ccd726aa63f5b20813', 'id': '5a24a9ccd726aa63f5b20813', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T17:23:26.809Z'}]
+2026-12-20 05:48:07 - mkk_pika - main.py:166 - INFO - 找到 182 张图片在:1_第1集
+2026-12-20 05:48:12 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   182, total: 182, progress:100%
+2026-12-20 05:48:12 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:12 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:12 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:13 - mkk_pika - recover.py:50 - INFO - [11805] HA-HA 恢复完成
+2026-12-20 05:48:13 - mkk_pika - main.py:98 - INFO - 开始检查妻子的世界是否存在未下载章节
+2026-12-20 05:48:13 - mkk_pika - main.py:113 - INFO - 正在下载:[妻子的世界]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:13 - mkk_pika - main.py:117 - INFO - [{'_id': '5a24a9dc354ecb0e79265469', 'id': '5a24a9dc354ecb0e79265469', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T17:23:50.771Z'}]
+2026-12-20 05:48:15 - mkk_pika - main.py:166 - INFO - 找到 216 张图片在:1_第1集
+2026-12-20 05:48:22 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   216, total: 216, progress:100%
+2026-12-20 05:48:22 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:22 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:22 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:23 - mkk_pika - recover.py:50 - INFO - [11806] 妻子的世界 恢复完成
+2026-12-20 05:48:23 - mkk_pika - main.py:98 - INFO - 开始检查放課後の優等生是否存在未下载章节
+2026-12-20 05:48:24 - mkk_pika - main.py:113 - INFO - 正在下载:[放課後の優等生]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:24 - mkk_pika - main.py:117 - INFO - [{'_id': '5a24aa481c6f59567ff62471', 'id': '5a24aa481c6f59567ff62471', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-04T01:42:40.027Z'}]
+2026-12-20 05:48:25 - mkk_pika - main.py:166 - INFO - 找到 217 张图片在:1_第1集
+2026-12-20 05:48:33 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   217, total: 217, progress:100%
+2026-12-20 05:48:33 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:33 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:33 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:34 - mkk_pika - recover.py:50 - INFO - [11807] 放課後の優等生 恢复完成
+2026-12-20 05:48:34 - mkk_pika - main.py:98 - INFO - 开始检查(C92) ご奉仕高雄さん (艦隊これくしょん -艦これ-)是否存在未下载章节
+2026-12-20 05:48:34 - mkk_pika - main.py:113 - INFO - 正在下载:[(C92) ご奉仕高雄さん (艦隊これくしょん -艦これ-)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:34 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2512f6d726aa63f5b209af', 'id': '5a2512f6d726aa63f5b209af', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-04T01:46:43.350Z'}]
+2026-12-20 05:48:34 - mkk_pika - main.py:166 - INFO - 找到 22 张图片在:1_第1集
+2026-12-20 05:48:35 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    22, total:  22, progress:100%
+2026-12-20 05:48:35 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:35 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:35 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:36 - mkk_pika - recover.py:50 - INFO - [11808] (C92) ご奉仕高雄さん (艦隊これくしょん -艦これ-) 恢复完成
+2026-12-20 05:48:36 - mkk_pika - main.py:98 - INFO - 开始检查Otokonoko Slave 是否存在未下载章节
+2026-12-20 05:48:36 - mkk_pika - main.py:113 - INFO - 正在下载:[Otokonoko Slave ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:36 - mkk_pika - main.py:117 - INFO - [{'_id': '5a25135c1c6f59567ff62645', 'id': '5a25135c1c6f59567ff62645', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-03T18:59:13.988Z'}]
+2026-12-20 05:48:37 - mkk_pika - main.py:166 - INFO - 找到 16 张图片在:1_第1集
+2026-12-20 05:48:38 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    16, total:  16, progress:100%
+2026-12-20 05:48:38 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:38 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:38 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:39 - mkk_pika - recover.py:50 - INFO - [11809] Otokonoko Slave  恢复完成
+2026-12-20 05:48:39 - mkk_pika - main.py:98 - INFO - 开始检查(アズレン夢想) 碧藍射爆 (アズールレーン)是否存在未下载章节
+2026-12-20 05:48:39 - mkk_pika - main.py:113 - INFO - 正在下载:[(アズレン夢想) 碧藍射爆 (アズールレーン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:39 - mkk_pika - main.py:117 - INFO - [{'_id': '5a251ea4292ce463a8baba56', 'id': '5a251ea4292ce463a8baba56', 'order': 1, 'title': '且看且珍惜~~~~~', 'updated_at': '2017-12-04T03:46:19.007Z'}]
+2026-12-20 05:48:39 - mkk_pika - main.py:166 - INFO - 找到 15 张图片在:1_且看且珍惜~~~~~
+2026-12-20 05:48:40 - mkk_pika - main.py:194 - INFO - [episode:且看且珍惜~~~~~] downloaded:    15, total:  15, progress:100%
+2026-12-20 05:48:40 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:40 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:40 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:41 - mkk_pika - recover.py:50 - INFO - [11810] (アズレン夢想) 碧藍射爆 (アズールレーン) 恢复完成
+2026-12-20 05:48:41 - mkk_pika - main.py:98 - INFO - 开始检查(C91) あの人に似たひと[人妻レイちゃんの憂鬱] (美少女戦士セーラームーン) 是否存在未下载章节
+2026-12-20 05:48:41 - mkk_pika - main.py:113 - INFO - 正在下载:[(C91) あの人に似たひと[人妻レイちゃんの憂鬱] (美少女戦士セーラームーン) ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:41 - mkk_pika - main.py:117 - INFO - [{'_id': '5a262286d726aa63f5b20c76', 'id': '5a262286d726aa63f5b20c76', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-05T03:14:09.963Z'}]
+2026-12-20 05:48:41 - mkk_pika - main.py:166 - INFO - 找到 29 张图片在:1_第1集
+2026-12-20 05:48:43 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    29, total:  29, progress:100%
+2026-12-20 05:48:43 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:43 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:43 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:44 - mkk_pika - recover.py:50 - INFO - [11811] (C91) あの人に似たひと[人妻レイちゃんの憂鬱] (美少女戦士セーラームーン)  恢复完成
+2026-12-20 05:48:44 - mkk_pika - main.py:98 - INFO - 开始检查アスナに総集編(ソードアート・オンライン)是否存在未下载章节
+2026-12-20 05:48:44 - mkk_pika - main.py:113 - INFO - 正在下载:[アスナに総集編(ソードアート・オンライン)]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:44 - mkk_pika - main.py:117 - INFO - [{'_id': '5a26229aefcb6463db5b45b7', 'id': '5a26229aefcb6463db5b45b7', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-05T04:16:22.540Z'}]
+2026-12-20 05:48:45 - mkk_pika - main.py:166 - INFO - 找到 61 张图片在:1_第1集
+2026-12-20 05:48:46 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:    61, total:  61, progress:100%
+2026-12-20 05:48:46 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:46 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:46 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:47 - mkk_pika - recover.py:50 - INFO - [11812] アスナに総集編(ソードアート・オンライン) 恢复完成
+2026-12-20 05:48:47 - mkk_pika - main.py:98 - INFO - 开始检查嫁まみれ是否存在未下载章节
+2026-12-20 05:48:48 - mkk_pika - main.py:113 - INFO - 正在下载:[嫁まみれ]-[]-[[]]-[total_pages:-1]
+2026-12-20 05:48:48 - mkk_pika - main.py:117 - INFO - [{'_id': '5a2647751723066cb4fa8f36', 'id': '5a2647751723066cb4fa8f36', 'order': 1, 'title': '第1集', 'updated_at': '2017-12-05T06:24:59.066Z'}]
+2026-12-20 05:48:49 - mkk_pika - main.py:166 - INFO - 找到 220 张图片在:1_第1集
+2026-12-20 05:48:57 - mkk_pika - main.py:194 - INFO - [episode:第1集       ] downloaded:   220, total: 220, progress:100%
+2026-12-20 05:48:57 - mkk_pika - database.py:306 - INFO - 数据库更新已下载章节
+2026-12-20 05:48:57 - mkk_pika - database.py:312 - INFO - 该漫画已下载章节如下
+2026-12-20 05:48:57 - mkk_pika - database.py:313 - INFO - ['1']
+2026-12-20 05:48:58 - mkk_pika - recover.py:50 - INFO - [11813] 嫁まみれ 恢复完成
+2026-12-20 05:48:58 - mkk_pika - recover.py:58 - INFO - 恢复编号区间：011675 - 011813（成功139本，未完成0本）
+2026-12-20 05:48:58 - mkk_pika - database.py:230 - INFO - 数据库连接已关闭
