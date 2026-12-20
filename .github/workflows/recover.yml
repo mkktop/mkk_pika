@@ -8,6 +8,9 @@ on:
       seq_max:
         description: '结束编号（含）'
         required: true
+concurrency:            # 与日常爬取共用同一队列，避免并行提交数据库
+  group: pika-crawler
+  cancel-in-progress: false
 jobs:
   recover:
     runs-on: ubuntu-latest

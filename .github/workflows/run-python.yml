@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '10 23 * * *'  # 北京时间每天上午7点10分运行（UTC+8 → 23+8=次日7:10）
   workflow_dispatch:  # 允许手动触发
+concurrency:            # 同一时间只允许一个实例运行，后来的排队等待，
+  group: pika-crawler   # 避免多个任务并行提交数据库互相顶掉
+  cancel-in-progress: false
 jobs:
   run-script:
     runs-on: ubuntu-latest  # 运行环境
